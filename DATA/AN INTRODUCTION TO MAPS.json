@@ -1,0 +1,405 @@
+[
+    {
+        "factId": "fact_001",
+        "sourceExcerpt": "A map is a representation or a drawing of the earth's surface or a part of it drawn on a flat surface according to a scale.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "A map is a representation or drawing of the Earth's surface, or a part of it, drawn on a flat surface according to a specific scale.",
+            "situational": "A cartographer translates the curved, massive real world onto a flat piece of paper, ensuring that the proportions between landmarks remain accurate."
+        },
+        "rawComponents": {
+            "targetAnswer": "Map",
+            "identAcceptableAnswers": [
+                "Map",
+                "Maps"
+            ]
+        }
+    },
+    {
+        "factId": "fact_002",
+        "sourceExcerpt": "PHYSICAL MAPS: Maps showing natural features of the earth such as plains, mountains, plateaus, rivers, oceans etc. are called physical or relief maps",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Physical maps, also referred to as relief maps, exclusively show natural geographical features of the Earth like plains, mountains, plateaus, rivers, and oceans.",
+            "situational": "A hiker consulting a chart specifically to see where the steepest mountain ranges and lowest valleys are located, without caring about city borders."
+        },
+        "rawComponents": {
+            "targetAnswer": "Physical Maps",
+            "mcqRelatedTerms": [
+                "Political Maps",
+                "Thematic Maps",
+                "Geohazard Maps"
+            ]
+        }
+    },
+    {
+        "factId": "fact_003",
+        "sourceExcerpt": "POLITICAL MAPS: Maps showing cities, towns and villages, and different countries and states of the world with their boundaries are called political maps",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Political maps specifically display human-made geographical divisions, including cities, towns, villages, countries, and states with their official boundaries.",
+            "situational": "A student studying for a geography test uses this document to memorize exactly where the boundary line between Canada and the United States is drawn."
+        },
+        "rawComponents": {
+            "targetAnswer": "Political Maps",
+            "matchPremise": "Political Maps",
+            "matchResponse": "Maps that show cities, towns, countries, states, and their boundaries."
+        }
+    },
+    {
+        "factId": "fact_004",
+        "sourceExcerpt": "THEMATIC MAPS: Some maps focus on specific information; such as road maps, rainfall maps, maps showing distribution of forests, industries etc. Are known as thematic maps.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Thematic maps are designed to focus on specific, specialized information such as road networks, rainfall patterns, or the distribution of forests and industries.",
+            "situational": "A meteorologist looks at a specialized chart that highlights nothing but the annual average precipitation across different provinces."
+        },
+        "rawComponents": {
+            "targetAnswer": "Thematic Maps",
+            "identAcceptableAnswers": [
+                "Thematic Maps",
+                "Thematic Map",
+                "Thematic"
+            ]
+        }
+    },
+    {
+        "factId": "fact_005",
+        "sourceExcerpt": "There are 5 Important Components of a Maps: Distance, Direction, Legends/Symbols, Coordinates, Scale Bar",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "The five important components required to accurately read a map are distance, direction, legends or symbols, coordinates, and a scale bar.",
+            "situational": "To fully utilize a navigational chart, you must use its tools to calculate how far away things are, which way is North, and what the little icons mean."
+        },
+        "rawComponents": {
+            "targetAnswer": "5 Important Components",
+            "mtfTrueStatement": "The five important components of a map are distance, direction, legends/symbols, coordinates, and a scale bar.",
+            "mtfFalseAlternative": "3 Important Components"
+        }
+    },
+    {
+        "factId": "fact_006",
+        "sourceExcerpt": "DISTANCE: Maps are drawings, which reduce the entire world or a part of it to fit on a sheet of paper. Maps are drawn to reduced scales. But this reduction is done very carefully so that the distance between the places is real.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Maps represent distance by carefully reducing the world using specific scales, ensuring the proportional distance between places remains true to reality.",
+            "situational": "Even though two cities are only two inches apart on the paper, the mathematical ratio used guarantees they represent exactly 200 actual miles."
+        },
+        "rawComponents": {
+            "targetAnswer": "Reduced scales",
+            "matchPremise": "Reduced scales",
+            "matchResponse": "The method by which maps carefully shrink real-world distances so they accurately fit on paper."
+        }
+    },
+    {
+        "factId": "fact_007",
+        "sourceExcerpt": "When large areas like continents or countries are to be shown on a paper, then we use a small scale. For example 5 cm. on the map shows 500 km. of the ground. It is called a small scale map.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "A small scale map is used when illustrating massive areas like continents or countries, where a small map measurement represents a huge real-world distance (e.g., 5 cm = 500 km).",
+            "situational": "A world map poster hanging in a classroom represents thousands of miles of ocean with just a few inches of blue ink."
+        },
+        "rawComponents": {
+            "targetAnswer": "Small scale map",
+            "mcqRelatedTerms": [
+                "Large scale map",
+                "Thematic map",
+                "Topographic map"
+            ]
+        }
+    },
+    {
+        "factId": "fact_008",
+        "sourceExcerpt": "When a small area like your village or town is to be shown on paper, then we use a large scale that is 5 cm. on the map shows 500 metres only on the ground. It is called a large scale map.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "A large scale map is utilized to show relatively small areas like a village or town, where the map measurement represents a much shorter ground distance (e.g., 5 cm = 500 meters).",
+            "situational": "A detailed layout of a university campus where every single building and pathway is visible because it covers a very constrained geographic zone."
+        },
+        "rawComponents": {
+            "targetAnswer": "Large scale map",
+            "identAcceptableAnswers": [
+                "Large scale map",
+                "Large scale"
+            ]
+        }
+    },
+    {
+        "factId": "fact_009",
+        "sourceExcerpt": "Large scale maps give more information than small scale maps.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Due to their closer focus, large scale maps inherently provide significantly more detailed geographical information than small scale maps.",
+            "situational": "A city planner prefers the zoomed-in neighborhood chart over the statewide chart because it reveals minor alleyways and individual property lines."
+        },
+        "rawComponents": {
+            "targetAnswer": "More information",
+            "mtfTrueStatement": "Large scale maps provide more detailed information than small scale maps.",
+            "mtfFalseAlternative": "Less information"
+        }
+    },
+    {
+        "factId": "fact_010",
+        "sourceExcerpt": "DIRECTION: Most maps contain an arrow marked with the letter \"N\" at the upper right hand corner.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "To indicate direction, most standard maps contain an arrow marked with the letter 'N' typically located at the upper right-hand corner.",
+            "situational": "A tourist turns their paper map so that the letter 'N' printed in the corner points towards the physical north they see on their phone's compass."
+        },
+        "rawComponents": {
+            "targetAnswer": "Upper right hand corner",
+            "identAcceptableAnswers": [
+                "Upper right hand corner",
+                "Upper right",
+                "Top right"
+            ]
+        }
+    },
+    {
+        "factId": "fact_011",
+        "sourceExcerpt": "We can find out the direction of a place with the help of a compass. It is an instrument used to find out main directions. Its magnetic needle always points towards north-south direction",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "A compass is an instrument used to determine the main geographic directions, functioning via a magnetic needle that reliably points in a north-south alignment.",
+            "situational": "A lost hiker pulls out a handheld device and waits for the spinning metal needle to settle and point toward the Earth's magnetic pole."
+        },
+        "rawComponents": {
+            "targetAnswer": "Compass",
+            "matchPremise": "Compass",
+            "matchResponse": "An instrument with a magnetic needle that always points in a north-south direction."
+        }
+    },
+    {
+        "factId": "fact_012",
+        "sourceExcerpt": "SYMBOLS: It is not possible to draw on a map the actual shape and size of different features such as buildings, roads, bridges, trees, railway lines or a well. So, they are shown by using certain letters, shades, colours, pictures and lines.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Symbols consisting of letters, shades, colors, pictures, and lines are used on maps because it is impossible to draw the actual shape and size of real-world features like buildings or bridges.",
+            "situational": "Instead of drawing an intricate, highly detailed picture of an airport, a cartographer simply stamps a tiny blue airplane icon on the map to save space."
+        },
+        "rawComponents": {
+            "targetAnswer": "Symbols",
+            "mcqRelatedTerms": [
+                "Coordinates",
+                "Scale bars",
+                "Compass needles"
+            ]
+        }
+    },
+    {
+        "factId": "fact_013",
+        "sourceExcerpt": "COORDINATES: Coordinates are a system of numbers, specifically latitude and longitude, used to pinpoint any location on Earth's surface.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Coordinates are a precise numerical system combining latitude and longitude that is used to pinpoint any exact location on the Earth's surface.",
+            "situational": "A rescue helicopter inputs a specific string of numbers into their navigation computer to fly exactly to a stranded vessel in the middle of the ocean."
+        },
+        "rawComponents": {
+            "targetAnswer": "Coordinates",
+            "identAcceptableAnswers": [
+                "Coordinates",
+                "Coordinate system"
+            ]
+        }
+    },
+    {
+        "factId": "fact_014",
+        "sourceExcerpt": "Latitude measures the north-south distance from the equator",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Latitude is the specific coordinate measurement that calculates the north-south distance of a location relative to the Earth's equator.",
+            "situational": "A sailor determines how many degrees straight upwards his ship has traveled away from the horizontal center line of the globe."
+        },
+        "rawComponents": {
+            "targetAnswer": "Latitude",
+            "mtfTrueStatement": "Latitude measures the north-south distance from the equator.",
+            "mtfFalseAlternative": "Longitude"
+        }
+    },
+    {
+        "factId": "fact_015",
+        "sourceExcerpt": "longitude measures the east-west distance from the prime meridian.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Longitude is the coordinate measurement that determines the east-west distance of a location away from the prime meridian.",
+            "situational": "A pilot calculates how far to the right they have flown across the planet relative to the vertical line passing through Greenwich."
+        },
+        "rawComponents": {
+            "targetAnswer": "Longitude",
+            "matchPremise": "Longitude",
+            "matchResponse": "A measurement indicating the east-west distance from the prime meridian."
+        }
+    },
+    {
+        "factId": "fact_016",
+        "sourceExcerpt": "Mostly expressed in DMS Format - Degrees, Minutes & Seconds. Ex. 123° 13' 5\"N, 9° 18' 55E",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Coordinates are most commonly expressed in the DMS Format, which mathematically stands for Degrees, Minutes, and Seconds.",
+            "situational": "A surveyor writes down the location of a new fault line using three distinct units of angular measurement denoted by tiny circles, single quotes, and double quotes."
+        },
+        "rawComponents": {
+            "targetAnswer": "DMS Format",
+            "identAcceptableAnswers": [
+                "DMS Format",
+                "DMS",
+                "Degrees, Minutes & Seconds"
+            ]
+        }
+    },
+    {
+        "factId": "fact_017",
+        "sourceExcerpt": "SCALE BAR: A scale bar on a map is a graphical representation that helps users estimate distances on the map. It shows how much distance on the map corresponds to a real-world distance, allowing for easier calculations.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "A scale bar is a graphical representation, essentially a marked line, that allows users to easily estimate how much map distance corresponds to physical real-world distance.",
+            "situational": "A driver uses a small piece of string to measure their route on the map, then places that string against a printed ruler at the bottom of the page to see how many kilometers the trip will be."
+        },
+        "rawComponents": {
+            "targetAnswer": "Scale Bar",
+            "mcqRelatedTerms": [
+                "Compass Rose",
+                "Coordinate Grid",
+                "Legend"
+            ]
+        }
+    },
+    {
+        "factId": "fact_018",
+        "sourceExcerpt": "Navigation and Exploration: Maps are fundamental for finding our way, whether it's navigating unfamiliar streets or exploring a new country.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Maps are fundamentally important for navigation and exploration, enabling people to find their way through unfamiliar streets or entirely new countries.",
+            "situational": "A tourist easily finds their hotel in a foreign city they have never visited before by following a printed grid of the local streets."
+        },
+        "rawComponents": {
+            "targetAnswer": "Navigation and Exploration",
+            "mtfTrueStatement": "Maps are fundamental for navigation and exploration in unfamiliar areas.",
+            "mtfFalseAlternative": "Geological weathering"
+        }
+    },
+    {
+        "factId": "fact_019",
+        "sourceExcerpt": "Understanding Geography: They illustrate the shapes and sizes of countries, the location of features like mountains and rivers, and the distribution of settlements and resources.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Maps are crucial for understanding geography as they visually illustrate the shapes of countries, locations of mountains and rivers, and the distribution of resources.",
+            "situational": "A student looks at an atlas to instantly grasp how massive the Pacific Ocean is compared to the landmass of Europe."
+        },
+        "rawComponents": {
+            "targetAnswer": "Understanding Geography",
+            "matchPremise": "Understanding Geography",
+            "matchResponse": "The application of maps to visually grasp the shapes of countries and the location of physical features."
+        }
+    },
+    {
+        "factId": "fact_020",
+        "sourceExcerpt": "Planning and Decision-Making: They are crucial for planning trips, routes, and even for developing strategies in fields like urban planning or disaster relief.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Maps provide essential data for planning and decision-making, such as developing strategies for urban planning or organizing disaster relief routes.",
+            "situational": "A city council examines a large chart of the downtown area to carefully decide the best possible location to build a new fire station for rapid response."
+        },
+        "rawComponents": {
+            "targetAnswer": "Planning and Decision-Making",
+            "identAcceptableAnswers": [
+                "Planning and Decision-Making",
+                "Planning",
+                "Decision-Making"
+            ]
+        }
+    },
+    {
+        "factId": "fact_021",
+        "sourceExcerpt": "Scientific Applications: Maps are used in various scientific disciplines, such as studying climate patterns, tracking pollution, and understanding the spread of diseases",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "In scientific applications, maps are heavily utilized to study climate patterns, track pollution vectors, and analyze the geographic spread of diseases.",
+            "situational": "Epidemiologists plot every newly reported case of a virus onto a digital geographic grid to predict which neighboring towns are at the highest risk of infection next."
+        },
+        "rawComponents": {
+            "targetAnswer": "Scientific Applications",
+            "mcqRelatedTerms": [
+                "Disaster Preparedness",
+                "Evacuation Planning",
+                "Navigation"
+            ]
+        }
+    },
+    {
+        "factId": "fact_022",
+        "sourceExcerpt": "GEOHAZARD MAPS ...are tools used to identify and map areas susceptible to natural geological hazards, like landslides, floods, and volcanic eruptions.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Geohazard maps are specialized tools explicitly designed to identify and map areas that are highly susceptible to natural geological hazards like landslides and floods.",
+            "situational": "A family checks a government-issued geological risk chart to ensure the house they want to buy isn't sitting directly in a historical mudslide zone."
+        },
+        "rawComponents": {
+            "targetAnswer": "Geohazard Maps",
+            "mtfTrueStatement": "Geohazard maps are tools used to identify areas susceptible to natural hazards like landslides and floods.",
+            "mtfFalseAlternative": "Political Maps"
+        }
+    },
+    {
+        "factId": "fact_023",
+        "sourceExcerpt": "Disaster Preparedness: Geohazard maps help communities understand their vulnerability to various natural hazards and take appropriate steps to mitigate the risks.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Geohazard maps heavily aid in disaster preparedness by helping communities understand their physical vulnerability and encouraging risk mitigation.",
+            "situational": "A coastal town, realizing they sit in a red zone on a tsunami chart, builds a massive sea wall and stockpiles emergency supplies."
+        },
+        "rawComponents": {
+            "targetAnswer": "Disaster Preparedness",
+            "matchPremise": "Disaster Preparedness",
+            "matchResponse": "Using geohazard maps to understand community vulnerability and mitigate natural risks."
+        }
+    },
+    {
+        "factId": "fact_024",
+        "sourceExcerpt": "Land Use Planning: They are used by local government units (LGUs) to incorporate hazard information into their Comprehensive Land Use Plans (CLUPs), ensuring that development occurs in safer areas.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Local government units utilize geohazard maps for land use planning by incorporating the risk data into their Comprehensive Land Use Plans (CLUPs).",
+            "situational": "A mayor signs a new zoning law that strictly forbids any new residential neighborhoods from being constructed near a riverbank known to flood every decade."
+        },
+        "rawComponents": {
+            "targetAnswer": "Comprehensive Land Use Plans",
+            "identAcceptableAnswers": [
+                "Comprehensive Land Use Plans",
+                "CLUPs",
+                "Land Use Planning"
+            ]
+        }
+    },
+    {
+        "factId": "fact_025",
+        "sourceExcerpt": "Infrastructure Design: Geohazard maps can inform the design and construction of infrastructure projects, minimizing the risk of damage from natural hazards.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Geohazard maps directly inform infrastructure design, ensuring that public construction projects are built to minimize damage from known natural hazards.",
+            "situational": "Civil engineers studying fault line charts decide exactly how deep and flexible the steel pillars for a new suspension bridge must be to survive an earthquake."
+        },
+        "rawComponents": {
+            "targetAnswer": "Infrastructure Design",
+            "mcqRelatedTerms": [
+                "Evacuation Planning",
+                "Scientific Applications",
+                "Thematic Mapping"
+            ]
+        }
+    },
+    {
+        "factId": "fact_026",
+        "sourceExcerpt": "Evacuation Planning: They can be used to identify safe evacuation routes and assembly points during a disaster.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Geohazard maps are vital for evacuation planning, providing the data needed to identify definitively safe escape routes and assembly points during a disaster event.",
+            "situational": "Emergency responders distribute pamphlets to citizens showing exactly which roads lead to the highest elevation points when the storm siren sounds."
+        },
+        "rawComponents": {
+            "targetAnswer": "Evacuation Planning",
+            "mtfTrueStatement": "Geohazard maps are used in evacuation planning to identify safe escape routes and assembly points.",
+            "mtfFalseAlternative": "Infrastructure Design"
+        }
+    }
+]

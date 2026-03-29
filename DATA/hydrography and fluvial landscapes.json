@@ -1,0 +1,1400 @@
+[
+    {
+        "factId": "fact_001",
+        "sourceExcerpt": "ALLUVIAL CHANNELS - CHANNELS THAT FORM IN SEDIMENT TRANSPORTED BY FIOWING WATER WHICH DEPOSITED IN A VALLEY.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Alluvial channels are channels that form in sediment that has been transported by flowing water and deposited within a valley.",
+            "situational": "A river carves its path not through solid bedrock, but through the loose mud, sand, and gravel it previously brought down from upstream."
+        },
+        "rawComponents": {
+            "targetAnswer": "Alluvial Channels",
+            "identAcceptableAnswers": [
+                "Alluvial Channels",
+                "Alluvial Channel"
+            ]
+        }
+    },
+    {
+        "factId": "fact_002",
+        "sourceExcerpt": "ALLUVIAL FAN A FAN-SHAPED DEPOSIT FORMED WHERE A FAST FLOWING STREAM FLATTENED, SLOWS, AND SPREADS TYPICALLY AT THE EXIT OF A CANYON ONTO A FLATTER PLAIN.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "An alluvial fan is a fan-shaped deposit created when a fast-flowing stream flattens, slows down, and spreads out, typically as it exits a canyon onto a flatter plain.",
+            "situational": "Water rushing out of a steep mountain gorge suddenly hits a wide, flat desert floor, causing it to lose speed and drop its carried rocks and silt in a wide, spreading triangular pile."
+        },
+        "rawComponents": {
+            "targetAnswer": "Alluvial Fan",
+            "mcqRelatedTerms": [
+                "Point Bar",
+                "Delta",
+                "Terrace"
+            ]
+        }
+    },
+    {
+        "factId": "fact_003",
+        "sourceExcerpt": "ANASTAMOSING CHANNEL HAVE A SET OF DISTRIBUTARIES THAT BRANCH AND REJOIN.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Anastomosing channels possess a set of distributaries that actively branch and rejoin each other.",
+            "situational": "A river splits into multiple stable, interconnected paths winding around permanent vegetated islands before merging back together downstream."
+        },
+        "rawComponents": {
+            "targetAnswer": "Anastomosing Channel",
+            "mtfTrueStatement": "Anastomosing channels possess a set of distributaries that branch and rejoin.",
+            "mtfFalseAlternative": "Dendritic Channel"
+        }
+    },
+    {
+        "factId": "fact_004",
+        "sourceExcerpt": "BEDROCK CHANNELS A PRODUCT OF EROSION INTO A ROCK WHICH FORM IN AREAS WHERE STREAMS HAVE STEEP SLOPES. THESE TEND TO BE RESILIENT TO EROSION AND PERSIST FOR LONG PERIODS OF TIME.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Bedrock channels are a product of erosion into solid rock, forming in areas with steep stream slopes, and are highly resilient to erosion, persisting for long periods.",
+            "situational": "A rapid mountain stream cuts directly through the underlying stone layers, altering its shape very slowly over centuries because of the hard material."
+        },
+        "rawComponents": {
+            "targetAnswer": "Bedrock Channels",
+            "matchPremise": "Bedrock Channels",
+            "matchResponse": "A channel formed by erosion into rock in steep-slope areas, known for being highly resilient to erosion and persisting over long periods."
+        }
+    },
+    {
+        "factId": "fact_005",
+        "sourceExcerpt": "DIVIDE - BOUNDARIES BETWEEN BASINS",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "A divide serves as the boundary line separating different drainage basins.",
+            "situational": "A high mountain ridge dictates that rain falling on the left side flows to the Pacific Ocean, while rain falling on the right side flows to the Atlantic."
+        },
+        "rawComponents": {
+            "targetAnswer": "Divide",
+            "identAcceptableAnswers": [
+                "Divide",
+                "Drainage Divide",
+                "Water divide"
+            ]
+        }
+    },
+    {
+        "factId": "fact_006",
+        "sourceExcerpt": "DRAINAGE SYSTEMS THESE ARE NETWORKS OF INTERCONNECTED STREAMS THAT DISPLAY A VARIETY OF PATTERNS.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Drainage systems are networks of interconnected streams that exhibit a variety of distinct patterns.",
+            "situational": "When viewed from above, the main river, its tributaries, and smaller creeks all link together to form a sprawling network moving water across the region."
+        },
+        "rawComponents": {
+            "targetAnswer": "Drainage Systems",
+            "mcqRelatedTerms": [
+                "River Zones",
+                "Fluvial Landforms",
+                "Hydrologic Cycle"
+            ]
+        }
+    },
+    {
+        "factId": "fact_007",
+        "sourceExcerpt": "EVAPOTRANSPIRATION - IT REFERS TO THE COMBINATION OF EVAPORATION AND TRANSPIRATION WHEREIN THE RELEASE OF WATER VAPOR EITHER BY TRANSFORMATION INTO GAS FROM BODIES OF WATER OR RELEASED BY ORGANISMS.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Evapotranspiration is the combined process of water evaporating from bodies of water and the transpiration of water vapor released by organisms into the atmosphere.",
+            "situational": "A hot day causes moisture to lift directly off the surface of a lake while the nearby forest trees simultaneously release water vapor from their leaves."
+        },
+        "rawComponents": {
+            "targetAnswer": "Evapotranspiration",
+            "mtfTrueStatement": "Evapotranspiration refers to the combined release of water vapor through evaporation from water bodies and transpiration by organisms.",
+            "mtfFalseAlternative": "Infiltration"
+        }
+    },
+    {
+        "factId": "fact_008",
+        "sourceExcerpt": "GULLIES - IT REFERS TO THE BODIES OF WATER FORMED WHEN RILLS MEET.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Gullies are bodies of water or channels that form when smaller rills merge together.",
+            "situational": "Tiny trickles of rainwater on a hillside combine into a larger, more deeply eroded trench as they flow downhill."
+        },
+        "rawComponents": {
+            "targetAnswer": "Gullies",
+            "matchPremise": "Gullies",
+            "matchResponse": "Bodies of water and incised channels formed when smaller rills meet."
+        }
+    },
+    {
+        "factId": "fact_009",
+        "sourceExcerpt": "HYDROLOGIC CYCLE - IT REFERS TO THE UNENDING CIRCULATION OF WATER BETWEEN THE HYDROSPHERE, ATMOSPHERE, GEOSPHERE, AND BIOSPHERE.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "The hydrologic cycle is the continuous, unending circulation of water among Earth's hydrosphere, atmosphere, geosphere, and biosphere.",
+            "situational": "The continuous journey of a water molecule as it evaporates from the ocean, falls as rain over a mountain, seeps into the soil, and is taken up by a plant."
+        },
+        "rawComponents": {
+            "targetAnswer": "Hydrologic Cycle",
+            "identAcceptableAnswers": [
+                "Hydrologic Cycle",
+                "Water Cycle"
+            ]
+        }
+    },
+    {
+        "factId": "fact_010",
+        "sourceExcerpt": "RILLS- IT REFERS TO HILLSIDE CHANNELS OF ONLY A FEW CENTIMETERS IN DEPTH AND WIDTH CUT BY EPHEMERAL RIVULETS.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Rills are very small hillside channels, only a few centimeters deep and wide, cut by short-lived, ephemeral rivulets.",
+            "situational": "After a heavy rainstorm, tiny, temporary grooves barely the width of a finger are carved into the bare soil of a sloping field."
+        },
+        "rawComponents": {
+            "targetAnswer": "Rills",
+            "mcqRelatedTerms": [
+                "Arroyos",
+                "Gullies",
+                "Valleys"
+            ]
+        }
+    },
+    {
+        "factId": "fact_011",
+        "sourceExcerpt": "RIVER - REFERS TO THE GENERAL TERM FOR STREAMS THAT HAVE NUMEROUS TRIBUTARIES AND CARRIES SUBSTANTIAL AMOUNT OF WATER.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "A river is a general term denoting a stream that has numerous tributaries and carries a substantial volume of water.",
+            "situational": "A massive, deep waterway that receives inflow from dozens of smaller creeks and streams across a large geographic area."
+        },
+        "rawComponents": {
+            "targetAnswer": "River",
+            "mtfTrueStatement": "A river is a stream that has numerous tributaries and carries a substantial amount of water.",
+            "mtfFalseAlternative": "Rill"
+        }
+    },
+    {
+        "factId": "fact_012",
+        "sourceExcerpt": "STREAM - WATER THAT FLOWS IN A CHANNEL, REGARDLESS OF SIZE.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "A stream is any body of water that flows within a channel, irrespective of its overall size.",
+            "situational": "Whether it's a massive waterway a mile across or a tiny brook you can step over, as long as the water is flowing in a defined bed, it falls under this category."
+        },
+        "rawComponents": {
+            "targetAnswer": "Stream",
+            "matchPremise": "Stream",
+            "matchResponse": "A general term for water flowing in a channel, regardless of its size."
+        }
+    },
+    {
+        "factId": "fact_013",
+        "sourceExcerpt": "TERRACE THESE ARE RELATIVELY FLAT SURFACES WHICH REPRESENT AN ABANDONED FLOODPLAIN. IT FORMS WHEN THE AREA A STREAM FLOWED TO IS ABOVE THE PRESENT FLOOD PLAIN AND CHANNEL.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "A terrace is a relatively flat surface representing an abandoned floodplain, formed when the stream's previous flow area is left elevated above the present floodplain and channel.",
+            "situational": "A step-like flat ledge found high up on the sides of a valley, showing where a river used to flood thousands of years ago before it cut much deeper into the earth."
+        },
+        "rawComponents": {
+            "targetAnswer": "Terrace",
+            "identAcceptableAnswers": [
+                "Terrace",
+                "River Terrace",
+                "Terraces"
+            ]
+        }
+    },
+    {
+        "factId": "fact_014",
+        "sourceExcerpt": "VALLEYS IT IS A RELATIVELY LARGE, ELONGATE, AND EXTERNALLY DRAINED AREA OF THE SURFACE OF THE EARTH THAT FORMS DUE TO STREAM EROSION OR GLACIAL ACTIVITY.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "A valley is a large, elongated, and externally drained depression on the Earth's surface formed primarily by stream erosion or glacial activity.",
+            "situational": "A vast, long depression between two mountain ranges that was slowly carved out over millennia by a flowing river or a moving glacier."
+        },
+        "rawComponents": {
+            "targetAnswer": "Valleys",
+            "mcqRelatedTerms": [
+                "Drainage Basins",
+                "Floodplains",
+                "Alluvial Fans"
+            ]
+        }
+    },
+    {
+        "factId": "fact_015",
+        "sourceExcerpt": "Hydrology is the study of water in general-its movement, distribution, and properties on Earth. Covers: Rainfall and evaporation, River flow and flooding, Surface water processes, Water cycle (hydrologic cycle)",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Hydrology is the comprehensive study of water on Earth, focusing on its movement, distribution, and properties, encompassing rainfall, evaporation, river flow, and the hydrologic cycle.",
+            "situational": "A scientist investigates how much rainwater naturally runs off into rivers versus how much evaporates back into the atmosphere in a particular region."
+        },
+        "rawComponents": {
+            "targetAnswer": "Hydrology",
+            "mtfTrueStatement": "Hydrology encompasses the study of water movement, rainfall, river flow, and the hydrologic cycle.",
+            "mtfFalseAlternative": "Hydrography"
+        }
+    },
+    {
+        "factId": "fact_016",
+        "sourceExcerpt": "Hydrography is the mapping and description of water bodies, especially for navigation. Covers: Mapping rivers, lakes, and oceans, Measuring depth (bathymetry), Charting coastlines and seafloor",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Hydrography is the physical mapping and description of water bodies primarily for navigational purposes, including bathymetry and charting coastlines.",
+            "situational": "A team uses sonar to map the depth of the ocean floor and chart the coastline to ensure cargo ships can safely pass without running aground."
+        },
+        "rawComponents": {
+            "targetAnswer": "Hydrography",
+            "matchPremise": "Hydrography",
+            "matchResponse": "The mapping and description of water bodies, including depth measurement and charting coastlines, especially for navigation."
+        }
+    },
+    {
+        "factId": "fact_017",
+        "sourceExcerpt": "Hydrogeology is the study of groundwater and how it interacts with rocks and soil. Covers: Aquifers, Groundwater flow, Wells and springs, Contamination of groundwater",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Hydrogeology focuses on the study of groundwater and its interactions with soil and rocks, including aquifers, wells, springs, and groundwater contamination.",
+            "situational": "An expert analyzes an underground aquifer to determine how quickly a toxic chemical spill on the surface might seep down and contaminate local drinking wells."
+        },
+        "rawComponents": {
+            "targetAnswer": "Hydrogeology",
+            "identAcceptableAnswers": [
+                "Hydrogeology",
+                "Hydrogeologist"
+            ]
+        }
+    },
+    {
+        "factId": "fact_018",
+        "sourceExcerpt": "EVAPORATION - The transformation of water from liquid to gas phases as it moves from the ground or bodies of water into the overlying atmosphere.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Evaporation is the phase transformation of water from a liquid to a gas as it moves from terrestrial surfaces or water bodies into the atmosphere.",
+            "situational": "A puddle on the sidewalk slowly disappears on a sunny afternoon as the liquid turns into invisible vapor."
+        },
+        "rawComponents": {
+            "targetAnswer": "Evaporation",
+            "mcqRelatedTerms": [
+                "Condensation",
+                "Infiltration",
+                "Transpiration"
+            ]
+        }
+    },
+    {
+        "factId": "fact_019",
+        "sourceExcerpt": "CONDENSATION - The transformation of water vapor to liquid water droplets in the air, creating clouds and fog.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Condensation is the process where water vapor transforms into liquid water droplets in the atmosphere, leading to the creation of clouds and fog.",
+            "situational": "Invisible moisture in the cool morning air gathers together to form a thick, low-lying fog over the valley."
+        },
+        "rawComponents": {
+            "targetAnswer": "Condensation",
+            "mtfTrueStatement": "Condensation involves the transformation of water vapor to liquid droplets, creating clouds and fog.",
+            "mtfFalseAlternative": "Evaporation"
+        }
+    },
+    {
+        "factId": "fact_020",
+        "sourceExcerpt": "(EVAPO)TRANSPIRATION - The release of water vapor from plants and soil into the air. Water vapor is a gas that cannot be seen.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Transpiration is the unseen release of water vapor gas from plants and soil directly into the atmosphere.",
+            "situational": "A sunflower absorbs moisture through its roots and later releases it from its leaves as an invisible gas into the surrounding air."
+        },
+        "rawComponents": {
+            "targetAnswer": "Transpiration",
+            "matchPremise": "Transpiration",
+            "matchResponse": "The release of unseen water vapor from plants and soil into the air."
+        }
+    },
+    {
+        "factId": "fact_021",
+        "sourceExcerpt": "INFILTRATION - The flow of water from the ground surface into the ground. Once infiltrated, the water becomes soil moisture or groundwater.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Infiltration is the downward flow of water from the Earth's surface into the ground, where it becomes soil moisture or groundwater.",
+            "situational": "Raindrops hit the porous dirt of a garden and slowly sink downward beneath the surface to be stored underground."
+        },
+        "rawComponents": {
+            "targetAnswer": "Infiltration",
+            "identAcceptableAnswers": [
+                "Infiltration",
+                "Infiltrate"
+            ]
+        }
+    },
+    {
+        "factId": "fact_022",
+        "sourceExcerpt": "RUN-OFF - The variety of ways by which water moves across the land. This includes both surface runoff and channel runoff. As it flows, the water may seep into the ground, evaporate into the air, become stored in lakes or reservoirs, or be extracted for agricultural or other human uses.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Run-off refers to the various ways water moves horizontally across the land surface or within channels, potentially leading to evaporation, infiltration, or storage.",
+            "situational": "Excess rainwater that the ground cannot absorb flows over the pavement and down the street into a nearby storm drain."
+        },
+        "rawComponents": {
+            "targetAnswer": "Run-off",
+            "mcqRelatedTerms": [
+                "Infiltration",
+                "Evaporation",
+                "Condensation"
+            ]
+        }
+    },
+    {
+        "factId": "fact_023",
+        "sourceExcerpt": "A drainage basin is an area of land that is drained by streams and its tributaries which contributes to a river system. an area of land where water from rain or snow melt drains downhill into a body of water such as a river, lake, wetland or ocean. These are usually bounded by divides.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "A drainage basin is a land area bounded by divides where precipitation or snowmelt drains downhill into a common body of water or river system.",
+            "situational": "An entire valley region acts like a giant funnel, collecting all the rain that falls within its mountainous borders and directing it into a single main lake at the bottom."
+        },
+        "rawComponents": {
+            "targetAnswer": "Drainage Basin",
+            "mtfTrueStatement": "A drainage basin is bounded by divides and funnels all rain and snowmelt into a common body of water.",
+            "mtfFalseAlternative": "Floodplain"
+        }
+    },
+    {
+        "factId": "fact_024",
+        "sourceExcerpt": "The drainage density is the sum of the length of the channels in a basin divided by the area of the basin.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Drainage density is a calculated metric representing the total sum length of all channels within a basin divided by the total area of that basin.",
+            "situational": "A researcher measures every small creek and major river inside a specific watershed and divides that total length by the watershed's square mileage."
+        },
+        "rawComponents": {
+            "targetAnswer": "Drainage Density",
+            "matchPremise": "Drainage Density",
+            "matchResponse": "The sum of the length of all channels in a basin divided by the basin's total area."
+        }
+    },
+    {
+        "factId": "fact_025",
+        "sourceExcerpt": "underlain by silty clay -high runoff potential -high drainage density",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Areas underlain by silty clay have a high runoff potential and consequently a high drainage density.",
+            "situational": "A region with highly impermeable, sticky dirt surfaces prevents water from soaking in, resulting in many small surface streams branching out."
+        },
+        "rawComponents": {
+            "targetAnswer": "Silty clay",
+            "identAcceptableAnswers": [
+                "Silty clay",
+                "Clay",
+                "Silty-clay"
+            ]
+        }
+    },
+    {
+        "factId": "fact_026",
+        "sourceExcerpt": "underlain by porous material -lower runoff potential -lower drainage density",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Areas underlain by porous material exhibit lower runoff potential, which leads to a lower overall drainage density.",
+            "situational": "A landscape made of loose, sandy soil absorbs most rainwater immediately, resulting in very few surface rivers forming."
+        },
+        "rawComponents": {
+            "targetAnswer": "Porous material",
+            "mcqRelatedTerms": [
+                "Silty clay",
+                "Bedrock",
+                "Impermeable rock"
+            ]
+        }
+    },
+    {
+        "factId": "fact_027",
+        "sourceExcerpt": "Factors that influences the drainage density: rock type, fracturing and foliation, soil type, relief, vegetation, rainfall amount, evapotranspiration",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Drainage density is influenced by multiple factors including rock and soil type, structural geology like fracturing, surface relief, vegetation, rainfall, and evapotranspiration.",
+            "situational": "The number of streams formed in an area is determined by a combination of how hard the underlying stone is, how steep the hills are, and how much rain falls annually."
+        },
+        "rawComponents": {
+            "targetAnswer": "Drainage Density Influences",
+            "mtfTrueStatement": "Vegetation, relief, soil type, and rainfall amount are all factors that influence drainage density.",
+            "mtfFalseAlternative": "Thalassostatic Control"
+        }
+    },
+    {
+        "factId": "fact_028",
+        "sourceExcerpt": "Zone of Sediment Production ...where most of the sediments are produced",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "The Zone of Sediment Production is the specific area, typically in the headwaters, where the majority of river sediments are generated through erosion.",
+            "situational": "High in the mountains, harsh weather and steep slopes constantly break down solid rock into smaller pebbles and soil, feeding the river's start."
+        },
+        "rawComponents": {
+            "targetAnswer": "Zone of Sediment Production",
+            "matchPremise": "Zone of Sediment Production",
+            "matchResponse": "The region in a river system where the majority of sediments are actively generated."
+        }
+    },
+    {
+        "factId": "fact_029",
+        "sourceExcerpt": "Zone of Transportation ...is where water and sediment that have been collected in the headwaters are transported downstream to a lake or ocean.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "The Zone of Transportation is the intermediate river segment where water and headwater sediments are moved downstream toward a receiving body of water.",
+            "situational": "The main trunk of a river carries dissolved minerals, suspended mud, and rolling boulders over long distances without significantly adding or dropping material."
+        },
+        "rawComponents": {
+            "targetAnswer": "Zone of Transportation",
+            "identAcceptableAnswers": [
+                "Zone of Transportation",
+                "Transportation Zone"
+            ]
+        }
+    },
+    {
+        "factId": "fact_030",
+        "sourceExcerpt": "Zone of Deposition ...is an area approaching or along the mouth of the river, where running water slows down and the energy to transport sediments is greatly reduced.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "The Zone of Deposition is found near the river's mouth where the water's velocity decreases, reducing its energy and causing sediments to settle.",
+            "situational": "As the river finally meets the sea, the water becomes sluggish, dropping all the mud and sand it was carrying to form a large, flat delta."
+        },
+        "rawComponents": {
+            "targetAnswer": "Zone of Deposition",
+            "mcqRelatedTerms": [
+                "Zone of Sediment Production",
+                "Zone of Transportation",
+                "Zone of Saturation"
+            ]
+        }
+    },
+    {
+        "factId": "fact_031",
+        "sourceExcerpt": "STREAM are smaller bodies of water that flow through a channel or bed from one area to another. They are typically fed by smaller tributaries and have a smaller watershed than rivers.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Streams are defined as smaller flowing bodies of water with relatively small watersheds that are fed by minor tributaries.",
+            "situational": "A modest, shallow flow of water winding through a forest, collecting water from just a few surrounding hills before feeding into something larger."
+        },
+        "rawComponents": {
+            "targetAnswer": "Stream",
+            "mtfTrueStatement": "Streams are smaller bodies of water with smaller watersheds compared to rivers.",
+            "mtfFalseAlternative": "Rivers"
+        }
+    },
+    {
+        "factId": "fact_032",
+        "sourceExcerpt": "RIVER typically have a larger watershed, which is the area of land that drains into the river.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Rivers are distinguished by having a larger watershed, representing a vast area of land that drains into them.",
+            "situational": "A massive waterway that serves as the final collection point for rain falling across an entire half of a continent."
+        },
+        "rawComponents": {
+            "targetAnswer": "River",
+            "matchPremise": "River",
+            "matchResponse": "A body of water that typically has a larger watershed area draining into it."
+        }
+    },
+    {
+        "factId": "fact_033",
+        "sourceExcerpt": "STREAM FLOW ...or discharge, is the volume of water that moves over a designated point over a fixed period of time.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Stream flow, also known as discharge, measures the specific volume of water moving past a designated point within a fixed period.",
+            "situational": "An engineer calculates that 500 cubic feet of water is passing beneath a bridge every single second."
+        },
+        "rawComponents": {
+            "targetAnswer": "Discharge",
+            "identAcceptableAnswers": [
+                "Discharge",
+                "Stream Flow",
+                "Streamflow"
+            ]
+        }
+    },
+    {
+        "factId": "fact_034",
+        "sourceExcerpt": "LAMINAR ...flow in which the fluid travels smoothly or in regular paths. Slow-moving streams.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Laminar flow occurs in slow-moving streams where the fluid travels smoothly and steadily in regular, parallel paths.",
+            "situational": "A gentle creek where the water glides effortlessly, appearing almost like glass without any swirling or splashing."
+        },
+        "rawComponents": {
+            "targetAnswer": "Laminar",
+            "mcqRelatedTerms": [
+                "Turbulent",
+                "Discharge",
+                "Antecedent"
+            ]
+        }
+    },
+    {
+        "factId": "fact_035",
+        "sourceExcerpt": "TURBULENT ...flow in which the fluid undergoes irregular fluctuations, or mixing.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Turbulent flow is characterized by fluid undergoing irregular fluctuations, chaotic mixing, and splashing.",
+            "situational": "Whitewater rapids violently crash against rocks, creating a chaotic mix of bubbling and swirling water."
+        },
+        "rawComponents": {
+            "targetAnswer": "Turbulent",
+            "mtfTrueStatement": "Turbulent flow describes fluid that undergoes irregular fluctuations and mixing.",
+            "mtfFalseAlternative": "Laminar"
+        }
+    },
+    {
+        "factId": "fact_036",
+        "sourceExcerpt": "Factors Affecting Flow Velocity: GRADIENT, CHANNEL SHAPE & SIZE, CHANNEL ROUGHNESS, DISCHARGE",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "The flow velocity of a stream is affected by its gradient, channel shape and size, channel roughness, and overall discharge.",
+            "situational": "How fast a river moves depends on how steep the hill is, how smooth the riverbed rocks are, and the sheer volume of water pushing through."
+        },
+        "rawComponents": {
+            "targetAnswer": "Flow Velocity Factors",
+            "matchPremise": "Flow Velocity Factors",
+            "matchResponse": "Variables including gradient, channel size/shape, roughness, and discharge."
+        }
+    },
+    {
+        "factId": "fact_037",
+        "sourceExcerpt": "River Source / Headwaters The beginning, or source, of a river is called its headwaters. Some headwaters are springs that come from under the ground. Others are marshy areas fed by mountain snow.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "The headwaters represent the beginning or source of a river, which can originate from underground springs or marshy areas fed by snowmelt.",
+            "situational": "A tiny trickle of water emerging from a high-altitude snowpack serves as the absolute starting point for a river that spans the entire country."
+        },
+        "rawComponents": {
+            "targetAnswer": "Headwaters",
+            "identAcceptableAnswers": [
+                "Headwaters",
+                "River Source",
+                "Source"
+            ]
+        }
+    },
+    {
+        "factId": "fact_038",
+        "sourceExcerpt": "Tributaries A tributary is a river or stream that feeds into another river, rather than ending in a lake, pond, or ocean.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "A tributary is a distinct river or stream that flows into a larger river system rather than discharging directly into a lake or ocean.",
+            "situational": "The Missouri River travels hundreds of miles solely to dump its water into the even larger Mississippi River."
+        },
+        "rawComponents": {
+            "targetAnswer": "Tributary",
+            "mcqRelatedTerms": [
+                "Headwaters",
+                "Delta",
+                "Oxbow Lake"
+            ]
+        }
+    },
+    {
+        "factId": "fact_039",
+        "sourceExcerpt": "Riverbank The land next to the river is called the riverbank, and the stream-side trees and other vegetation is sometimes called the \"riparian zone.\"",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "The riverbank is the land immediately adjacent to a river, and its associated stream-side vegetation is referred to as the riparian zone.",
+            "situational": "A lush, green strip of trees and bushes thriving right on the edge of the flowing water, providing habitat for local birds."
+        },
+        "rawComponents": {
+            "targetAnswer": "Riparian zone",
+            "mtfTrueStatement": "The vegetation growing alongside a riverbank is often referred to as the riparian zone.",
+            "mtfFalseAlternative": "Thalweg"
+        }
+    },
+    {
+        "factId": "fact_040",
+        "sourceExcerpt": "Channel A river's channel is its unique signature, the course it carves across the landscape. The shape of a river channel depends on how much water has been flowing in it for how long, over what kinds of soil, rock, and vegetation.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "A river's channel is the carved course it takes across a landscape, with its shape dictated by water volume, duration, soil, rock, and vegetation.",
+            "situational": "The physical groove cut into the earth by flowing water, which might be deep and narrow if cutting through hard rock, or wide and shifting in soft soil."
+        },
+        "rawComponents": {
+            "targetAnswer": "Channel",
+            "matchPremise": "Channel",
+            "matchResponse": "The unique carved course of a river, shaped by time, water volume, and underlying geology."
+        }
+    },
+    {
+        "factId": "fact_041",
+        "sourceExcerpt": "Mouth / Delta The end of a river is its mouth, or delta. At a river's delta, the land flattens out and the water loses speed, spreading into a fan shape.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "The mouth or delta is the end of a river where the land flattens, water velocity drops, and it spreads out into a fan shape before meeting a larger body of water.",
+            "situational": "The Mississippi River terminates in Louisiana, spreading out into a massive, muddy, fan-like network of slow-moving channels flowing into the Gulf of Mexico."
+        },
+        "rawComponents": {
+            "targetAnswer": "Delta",
+            "identAcceptableAnswers": [
+                "Delta",
+                "Mouth",
+                "River Mouth"
+            ]
+        }
+    },
+    {
+        "factId": "fact_042",
+        "sourceExcerpt": "DRAINAGE PATTERN is the arrangement or network of rivers and streams in a particular area. It reflects how water flows across the landscape. Largely controlled by: Topography, Rock Type, Geologic Structures",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "A drainage pattern is the specific arrangement of streams in an area, largely controlled by topography, rock type, and geologic structures.",
+            "situational": "The way a network of streams looks from a satellite map—whether it looks like a tree or a grid—is heavily dictated by the shape of the land and the faults beneath."
+        },
+        "rawComponents": {
+            "targetAnswer": "Drainage Pattern",
+            "mcqRelatedTerms": [
+                "Stream Order",
+                "Hydrologic Cycle",
+                "Drainage Density"
+            ]
+        }
+    },
+    {
+        "factId": "fact_043",
+        "sourceExcerpt": "Dendritic pattern develops on relatively uniform surface materials... Horizontally bedded sediments or bevelled, uniformly crystalline rocks.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "A dendritic drainage pattern develops over relatively uniform surface materials, such as horizontally bedded sediments or uniformly crystalline rocks.",
+            "situational": "A river network that branches out like the random, natural veins of a leaf, formed because the ground it flows over is made of the exact same flat dirt everywhere."
+        },
+        "rawComponents": {
+            "targetAnswer": "Dendritic pattern",
+            "mtfTrueStatement": "A dendritic pattern develops on uniform surface materials like horizontally bedded sediments.",
+            "mtfFalseAlternative": "Trellis pattern"
+        }
+    },
+    {
+        "factId": "fact_044",
+        "sourceExcerpt": "Radial pattern develops on isolated volcanic cones or domes",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "A radial drainage pattern forms as water flows outward from the center of isolated volcanic cones or geological domes.",
+            "situational": "Streams flowing downwards in every direction from the single peak of Mount Fuji, resembling the spokes of a bicycle wheel."
+        },
+        "rawComponents": {
+            "targetAnswer": "Radial pattern",
+            "matchPremise": "Radial pattern",
+            "matchResponse": "A drainage network that develops on isolated volcanic cones or domes."
+        }
+    },
+    {
+        "factId": "fact_045",
+        "sourceExcerpt": "Rectangular pattern develops on highly jointed bedrock... Joints and faults at right angles.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "A rectangular drainage pattern occurs on highly jointed bedrock where joints and faults intersect at right angles.",
+            "situational": "A river system takes sharp, 90-degree turns constantly because the underlying stone is fractured into blocky, grid-like patterns."
+        },
+        "rawComponents": {
+            "targetAnswer": "Rectangular pattern",
+            "identAcceptableAnswers": [
+                "Rectangular pattern",
+                "Rectangular"
+            ]
+        }
+    },
+    {
+        "factId": "fact_046",
+        "sourceExcerpt": "Trellis pattern develops in areas of alternating weak and resistant bedrock... Dipping or folded sedimentary, volcanic, or low-grade meta-sedimentary rocks with different weathering.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "A trellis pattern develops in regions characterized by alternating bands of weak and resistant bedrock, such as folded sedimentary rocks.",
+            "situational": "Parallel main rivers flow down long valleys of soft rock, while tiny, short tributaries cut down the steep sides of hard rock ridges to join them."
+        },
+        "rawComponents": {
+            "targetAnswer": "Trellis pattern",
+            "mcqRelatedTerms": [
+                "Dendritic pattern",
+                "Radial pattern",
+                "Rectangular pattern"
+            ]
+        }
+    },
+    {
+        "factId": "fact_047",
+        "sourceExcerpt": "Erosional patterns: dendritic (and subdendritic), parallel (subparallel), radial (outward and inward flowing), annular, Trellis, Rectangular (and angulate) patterns",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "According to Van der Weg, erosional drainage patterns include dendritic, parallel, radial, annular, trellis, and rectangular patterns.",
+            "situational": "A geologist categorizes a river layout formed by the slow carving away of rock into categories like annular or dendritic."
+        },
+        "rawComponents": {
+            "targetAnswer": "Erosional patterns",
+            "mtfTrueStatement": "Dendritic, radial, annular, and trellis are all classified as erosional drainage patterns.",
+            "mtfFalseAlternative": "Depositional patterns"
+        }
+    },
+    {
+        "factId": "fact_048",
+        "sourceExcerpt": "Depositional Patterns: straight, braided, meandering",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Depositional drainage patterns include straight, braided, and meandering formations.",
+            "situational": "A river layout defined by how it drops sediment rather than cuts rock, forming wandering loops or interconnected sandy braids."
+        },
+        "rawComponents": {
+            "targetAnswer": "Depositional Patterns",
+            "matchPremise": "Depositional Patterns",
+            "matchResponse": "Drainage classifications that include straight, braided, and meandering channels."
+        }
+    },
+    {
+        "factId": "fact_049",
+        "sourceExcerpt": "Special patterns: sinkhole, knob-and-kettle patterns, deranged, palimpsest",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Special drainage patterns encompass sinkhole, knob-and-kettle, deranged, and palimpsest formations.",
+            "situational": "A highly chaotic waterway with no clear logic, formed by recent glacial retreat, leaving behind random lakes and disjointed streams."
+        },
+        "rawComponents": {
+            "targetAnswer": "Special patterns",
+            "identAcceptableAnswers": [
+                "Special patterns",
+                "Special"
+            ]
+        }
+    },
+    {
+        "factId": "fact_050",
+        "sourceExcerpt": "PERENNIAL STREAMS water flows in these streams throughout the year.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Perennial streams are bodies of water that maintain continuous flow throughout the entire year.",
+            "situational": "A creek that you can visit in the dead of winter or the height of a dry summer and still find water running through it reliably."
+        },
+        "rawComponents": {
+            "targetAnswer": "Perennial Streams",
+            "mcqRelatedTerms": [
+                "Intermittent Streams",
+                "Ephemeral Streams",
+                "Antecedent Streams"
+            ]
+        }
+    },
+    {
+        "factId": "fact_051",
+        "sourceExcerpt": "INTERMITTENT STREAMS flows during certain times of the year when smaller upstream waters are flowing and when groundwater provides enough water for stream flow",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Intermittent streams flow only during specific times of the year, dependent on upstream waters and sufficient groundwater supply.",
+            "situational": "A stream bed that is completely dry during the autumn but gushes with water every spring when the mountain snow melts."
+        },
+        "rawComponents": {
+            "targetAnswer": "Intermittent Streams",
+            "mtfTrueStatement": "Intermittent streams flow only during certain times of the year when supported by groundwater and upstream flows.",
+            "mtfFalseAlternative": "Perennial Streams"
+        }
+    },
+    {
+        "factId": "fact_052",
+        "sourceExcerpt": "EPHEMERAL STREAMS these streams flow only for a short time, usually after a heavy rain.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Ephemeral streams flow for very short, temporary periods, typically occurring strictly after heavy rainfall events.",
+            "situational": "A dusty trench in the desert that suddenly becomes a raging river for three hours following a massive thunderstorm, then vanishes."
+        },
+        "rawComponents": {
+            "targetAnswer": "Ephemeral Streams",
+            "matchPremise": "Ephemeral Streams",
+            "matchResponse": "Channels that flow only for short durations, almost exclusively immediately after heavy rains."
+        }
+    },
+    {
+        "factId": "fact_053",
+        "sourceExcerpt": "STRAHLER'S ORDERING SYSTEM THE UPPERMOST CHANNELS IN A DRAINAGE NETWORK (HEADWATER CHANNELS WITH NO TRIBUTARIES) ARE DESIGNATED AS FIRST-ORDER STREAMS.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "In Strahler's Ordering System, the uppermost headwater channels that have no tributaries of their own are designated as first-order streams.",
+            "situational": "A hydrologist looks at a map and labels every tiny starting point of a river network with the number '1' because nothing flows into them."
+        },
+        "rawComponents": {
+            "targetAnswer": "Strahler's Ordering System",
+            "identAcceptableAnswers": [
+                "Strahler's Ordering System",
+                "Strahler",
+                "Strahler's System"
+            ]
+        }
+    },
+    {
+        "factId": "fact_054",
+        "sourceExcerpt": "SHREVE METHOD DEFINES THE MAGNITUDE OF A CHANNEL AS THE TOTAL NUMBER OF TRIBUTARIES THAT FEED IT.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "The Shreve Method defines a channel's magnitude by summing the total number of individual tributaries that feed into it.",
+            "situational": "A river is designated as a magnitude '5' strictly because there are exactly 5 smaller streams upstream that merge to create it."
+        },
+        "rawComponents": {
+            "targetAnswer": "Shreve Method",
+            "mcqRelatedTerms": [
+                "Strahler's Ordering System",
+                "Van der Weg System",
+                "Trellis Method"
+            ]
+        }
+    },
+    {
+        "factId": "fact_055",
+        "sourceExcerpt": "ANTECEDENT STREAM is a stream that was established before local uplift began, and incised (cut) its channel at the same rate that the land was rising.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "An antecedent stream was established prior to tectonic uplift and managed to downcut its channel at a rate matching the rising of the landmass.",
+            "situational": "A river cuts directly through a high mountain ridge because the river was there first, and it acted like a saw cutting downward as the mountain was slowly pushed up around it."
+        },
+        "rawComponents": {
+            "targetAnswer": "Antecedent Stream",
+            "mtfTrueStatement": "An antecedent stream cuts its channel at the same rate the land rises, having been established before the uplift began.",
+            "mtfFalseAlternative": "Anastomosing Stream"
+        }
+    },
+    {
+        "factId": "fact_056",
+        "sourceExcerpt": "SEDIMENT TRANSPORT IN STREAMS/RIVERS Dissolved Load, Suspended Load, Bed Load",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Sediment transport in streams and rivers is categorized into three types: dissolved load, suspended load, and bed load.",
+            "situational": "A river carries invisible salts in the water, cloudy silt floating in the middle, and heavy gravel rolling along the bottom."
+        },
+        "rawComponents": {
+            "targetAnswer": "Sediment Transport",
+            "matchPremise": "Sediment Transport Types",
+            "matchResponse": "Categorized into dissolved load, suspended load, and bed load."
+        }
+    },
+    {
+        "factId": "fact_057",
+        "sourceExcerpt": "Stream capacity is a measure of the total sediment (material other than water) a stream can carry.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Stream capacity measures the total absolute volume or amount of sediment that a stream is capable of carrying.",
+            "situational": "A fast-moving flood can haul thousands of tons of dirt and rock in total, representing a massive limit to its carrying ability."
+        },
+        "rawComponents": {
+            "targetAnswer": "Stream capacity",
+            "identAcceptableAnswers": [
+                "Stream capacity",
+                "Capacity"
+            ]
+        }
+    },
+    {
+        "factId": "fact_058",
+        "sourceExcerpt": "Stream competence reflects the ability of a stream to transport a particular size of particle (e.g., boulder, pebble, etc).",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Stream competence indicates the maximum physical size of a particle, such as a boulder or pebble, that a stream has the energy to transport.",
+            "situational": "While a slow river can carry a lot of fine mud, it lacks the raw physical power to push a heavy, basketball-sized rock down its bed."
+        },
+        "rawComponents": {
+            "targetAnswer": "Stream competence",
+            "mcqRelatedTerms": [
+                "Stream capacity",
+                "Discharge",
+                "Drainage density"
+            ]
+        }
+    },
+    {
+        "factId": "fact_059",
+        "sourceExcerpt": "MEANDER wander snake-like across a floodplain.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "A meandering channel wanders in a snake-like, curving path back and forth across a relatively flat floodplain.",
+            "situational": "A slow river travels across a wide, flat farm field, creating huge, sweeping 'S' curves rather than flowing in a straight line."
+        },
+        "rawComponents": {
+            "targetAnswer": "Meander",
+            "mtfTrueStatement": "A meander is a channel type that wanders snake-like across a flat floodplain.",
+            "mtfFalseAlternative": "Braided channel"
+        }
+    },
+    {
+        "factId": "fact_060",
+        "sourceExcerpt": "BRAIDED depositional forms that occur where the flows divides into a series of braids.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Braided channels are depositional forms created when a river's flow divides into a series of interconnected, interwoven sub-channels.",
+            "situational": "A wide river is choked with gravel bars, causing the water to split and weave around the islands like strands of hair."
+        },
+        "rawComponents": {
+            "targetAnswer": "Braided",
+            "matchPremise": "Braided Channel",
+            "matchResponse": "A depositional channel form characterized by flow that divides into multiple interwoven strands."
+        }
+    },
+    {
+        "factId": "fact_061",
+        "sourceExcerpt": "ANASTOMOSING STREAM ...is a type of river system that consists of multiple interconnected channels separated by stable, vegetated islands. These channels split and rejoin, forming a network, but unlike braided rivers, the channels are more stable and fixed in position.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "An anastomosing stream features multiple interconnected, splitting, and rejoining channels separated by permanent, vegetated islands, remaining more stable than braided rivers.",
+            "situational": "A complex river network winds around large, permanent forested islands; the water paths rarely change their course over decades, unlike easily shifted sandbars."
+        },
+        "rawComponents": {
+            "targetAnswer": "Anastomosing Stream",
+            "identAcceptableAnswers": [
+                "Anastomosing Stream",
+                "Anastomosing",
+                "Anastomosing Channel"
+            ]
+        }
+    },
+    {
+        "factId": "fact_062",
+        "sourceExcerpt": "Key Characteristics [Anastomosing Stream] Multiple channels that reconnect downstream, Channels are deep and narrow, Islands are permanent and often vegetated, Low sediment mobility, Banks are stable (often clay-rich or vegetated)",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Key characteristics of an anastomosing stream include deep and narrow channels, permanent vegetated islands, low sediment mobility, and highly stable banks.",
+            "situational": "A researcher observes a river split where the dirt walls are firm, held together by thick clay and plant roots, preventing the river from easily widening or shifting."
+        },
+        "rawComponents": {
+            "targetAnswer": "Anastomosing Stream Characteristics",
+            "mcqRelatedTerms": [
+                "Braided Stream Characteristics",
+                "Meandering Stream Characteristics",
+                "Ephemeral Stream Characteristics"
+            ]
+        }
+    },
+    {
+        "factId": "fact_063",
+        "sourceExcerpt": "non-alluvial (bedrock) (A) Bedrock River ...when rivers actively incise into bedrock and limits the dynamic evolution of the river",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "A non-alluvial or bedrock river actively incises into solid bedrock, which severely limits the dynamic lateral evolution and shifting of the river.",
+            "situational": "Trapped in a deep gorge of solid granite, a river has no loose dirt banks to erode, meaning it cannot change its left-to-right path, only cut deeper."
+        },
+        "rawComponents": {
+            "targetAnswer": "Bedrock River",
+            "mtfTrueStatement": "A bedrock river actively incises into solid rock, limiting its dynamic evolution and lateral movement.",
+            "mtfFalseAlternative": "Alluvial River"
+        }
+    },
+    {
+        "factId": "fact_064",
+        "sourceExcerpt": "alluvial (B) Alluvial River ...flows on a bed of sediments they have deposited and can continue to transport.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "An alluvial river flows atop a bed of loose sediments that the river itself deposited and retains the ability to continue transporting.",
+            "situational": "A lowland river easily carves away its sandy banks during a flood, picking up the loose dirt and moving it further downstream to build a new sandbar."
+        },
+        "rawComponents": {
+            "targetAnswer": "Alluvial River",
+            "matchPremise": "Alluvial River",
+            "matchResponse": "A river that flows on a self-deposited bed of sediments that it can continually transport and reshape."
+        }
+    },
+    {
+        "factId": "fact_065",
+        "sourceExcerpt": "VALLEY - A VALLEY IS A RELATIVELY LARGE, ELONGATE, AND EXTERNALLY DRAINED AREA OF THE SURFACE OF THE EARTH THAT FORMS DUE TO STREAM EROSION OR GLACIAL ACTIVITY.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "A valley is defined as a relatively large, elongated, and externally drained area of the Earth's surface formed by either stream erosion or glacial activity.",
+            "situational": "A massive, long depression carved between two towering mountain ranges by a glacier moving through the landscape thousands of years ago."
+        },
+        "rawComponents": {
+            "targetAnswer": "Valley",
+            "identAcceptableAnswers": [
+                "Valley",
+                "Valleys"
+            ]
+        }
+    },
+    {
+        "factId": "fact_066",
+        "sourceExcerpt": "2 basic valley types: *V-shaped *U-shaped",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "The two basic types of valleys, classified by their shape, are V-shaped and U-shaped.",
+            "situational": "Depending on whether it was cut by a sharp, fast-moving river or a wide, slow-moving block of ice, a gorge takes on one of two distinct alphabet-letter profiles."
+        },
+        "rawComponents": {
+            "targetAnswer": "V-shaped and U-shaped",
+            "mcqRelatedTerms": [
+                "Dendritic and Radial",
+                "Braided and Meandering",
+                "Paired and Unpaired"
+            ]
+        }
+    },
+    {
+        "factId": "fact_067",
+        "sourceExcerpt": "V- SHAPED VALLEY - IS FORMED BY EROSION FROM A RIVER OR STREAM OVER TIME. IT IS CALLED A V-VALLEY AS THE SHAPE OF THE VALLEY IS THE SAME AS THE LETTER \"V\". SHARP IN FORM. VERTICAL EROSION",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "A V-shaped valley has a sharp form created by intense vertical erosion from a river or stream over time.",
+            "situational": "A rapid river cuts straight down into the earth, creating steep, plunging sides that meet at a sharp point at the very bottom."
+        },
+        "rawComponents": {
+            "targetAnswer": "V-Shaped Valley",
+            "mtfTrueStatement": "A V-shaped valley is sharp in form and created by the vertical erosion of a river or stream.",
+            "mtfFalseAlternative": "U-Shaped Valley"
+        }
+    },
+    {
+        "factId": "fact_068",
+        "sourceExcerpt": "U-SHAPED VALLEY SMOOTH FORM. IS ONE OF THE FEATURES CREATED BY GLACIERS AS THEY ERODE, OR WEAR AWAY, THE LAND THAT THEY MOVE THROUGH.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "A U-shaped valley exhibits a smooth form and is a primary feature created by the grinding erosion of moving glaciers.",
+            "situational": "A massive block of ice bulldozes through a mountain pass, grinding down the sides and bottom into a wide, curved bowl shape."
+        },
+        "rawComponents": {
+            "targetAnswer": "U-Shaped Valley",
+            "matchPremise": "U-Shaped Valley",
+            "matchResponse": "A smooth-formed land feature carved entirely by the erosive wearing action of a moving glacier."
+        }
+    },
+    {
+        "factId": "fact_069",
+        "sourceExcerpt": "POROSITY ....is a measure of the void spaces in a material.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Porosity is a scientific measure determining the volume of void or empty spaces within a material.",
+            "situational": "A sponge has high measurements in this specific metric because it is full of tiny holes holding nothing but air."
+        },
+        "rawComponents": {
+            "targetAnswer": "Porosity",
+            "identAcceptableAnswers": [
+                "Porosity"
+            ]
+        }
+    },
+    {
+        "factId": "fact_070",
+        "sourceExcerpt": "PERMEABILITY • ...is a measure of the ability of a material (such as rocks) to transmit fluids.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Permeability measures the physical ability of a material, like rock or soil, to transmit fluids through its structure.",
+            "situational": "Even though a rock has holes inside it, water cannot pass through it because the holes aren't connected, resulting in a low score for this metric."
+        },
+        "rawComponents": {
+            "targetAnswer": "Permeability",
+            "mcqRelatedTerms": [
+                "Porosity",
+                "Infiltration",
+                "Discharge"
+            ]
+        }
+    },
+    {
+        "factId": "fact_071",
+        "sourceExcerpt": "Fluvial Deposition and Erosion Landforms Landforms created by the depositional and erosional activity of rivers.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Fluvial deposition and erosion landforms are physical geographic features generated exclusively by the activity of rivers.",
+            "situational": "Any hill, valley, or sandbar that exists solely because a flowing river either dumped dirt there or scraped dirt away."
+        },
+        "rawComponents": {
+            "targetAnswer": "Fluvial Landforms",
+            "mtfTrueStatement": "Fluvial deposition and erosion landforms are created by the activity of rivers.",
+            "mtfFalseAlternative": "Glacial Landforms"
+        }
+    },
+    {
+        "factId": "fact_072",
+        "sourceExcerpt": "FLOODPLAIN an area of moderately flat land next to a body of water like a creek or stream, formed from debris deposited when the river is flooded.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "A floodplain is moderately flat land adjacent to a stream or creek, constructed over time by debris and sediment deposited during flood events.",
+            "situational": "The flat farmland running alongside a river is incredibly fertile because every spring, the river spills over its banks and drops nutrient-rich mud over the entire area."
+        },
+        "rawComponents": {
+            "targetAnswer": "Floodplain",
+            "matchPremise": "Floodplain",
+            "matchResponse": "A flat area next to a river composed of debris deposited during flooding."
+        }
+    },
+    {
+        "factId": "fact_073",
+        "sourceExcerpt": "Meandering Stream – develop in relatively flat areas such as floodplain",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Meandering streams preferentially develop their characteristic curves in relatively flat topographical areas like floodplains.",
+            "situational": "Because the ground lacks any steep slopes to force water in a straight, fast line, the river lazily snakes left and right across the wide valley floor."
+        },
+        "rawComponents": {
+            "targetAnswer": "Meandering Stream",
+            "identAcceptableAnswers": [
+                "Meandering Stream",
+                "Meandering Channel",
+                "Meander"
+            ]
+        }
+    },
+    {
+        "factId": "fact_074",
+        "sourceExcerpt": "Meander Scar - Is a geological feature formed by the remnants of a meandering water channel.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "A meander scar is a geological trace or remnant left behind on the landscape by a former meandering water channel that has dried up or moved.",
+            "situational": "Looking down from an airplane, you can see a crescent-shaped depression in the grass where a river's loop used to flow centuries ago."
+        },
+        "rawComponents": {
+            "targetAnswer": "Meander Scar",
+            "mcqRelatedTerms": [
+                "Yazoo Tributary",
+                "Point Bar",
+                "Alluvial Fan"
+            ]
+        }
+    },
+    {
+        "factId": "fact_075",
+        "sourceExcerpt": "Yazoo Tributary: A Yazoo stream is a geologic and hydrologic term for any tributary stream that runs parallel to, and within the floodplain of a larger river for considerable distance, before eventually joining it.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "A Yazoo tributary runs parallel to a larger river within the same floodplain for a considerable distance before finally joining it.",
+            "situational": "A smaller creek is trapped behind a large river's natural dirt wall, forcing it to flow alongside the main river for miles before it finds a gap to merge."
+        },
+        "rawComponents": {
+            "targetAnswer": "Yazoo Tributary",
+            "mtfTrueStatement": "A Yazoo tributary runs parallel within the floodplain of a larger river for a considerable distance before joining.",
+            "mtfFalseAlternative": "Antecedent Stream"
+        }
+    },
+    {
+        "factId": "fact_076",
+        "sourceExcerpt": "Cutoff - natural form of a cutting or cut in a river that occurs when a meander bend in a river is breached by a chute channel that connects the two closest parts of the bend.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "A cutoff occurs when a meander bend is naturally breached by a new, shorter chute channel that connects the two closest points of the loop.",
+            "situational": "During a massive flood, the water decides it's easier to smash straight through the narrow neck of land rather than travel the long way around the river's curve."
+        },
+        "rawComponents": {
+            "targetAnswer": "Cutoff",
+            "matchPremise": "Cutoff",
+            "matchResponse": "A breach formed by a chute channel connecting the two closest parts of a meander bend."
+        }
+    },
+    {
+        "factId": "fact_077",
+        "sourceExcerpt": "Backswamp - The section of a floodplain where deposits of fine silts and clays settle after a flood.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "A backswamp is the specific section of a floodplain where very fine silts and clays finally settle out of the water after a flood event.",
+            "situational": "The lowest-lying, poorly drained marshy area far from the main river channel where the finest, stickiest mud settles after the floodwaters retreat."
+        },
+        "rawComponents": {
+            "targetAnswer": "Backswamp",
+            "identAcceptableAnswers": [
+                "Backswamp",
+                "Back swamp"
+            ]
+        }
+    },
+    {
+        "factId": "fact_078",
+        "sourceExcerpt": "Point Bar - A point bar is a depositional feature made of alluvium that accumulates on the inside bend of streams and rivers below the slip-off slope.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "A point bar is an alluvial depositional feature that accumulates on the slower-moving inside bend of meandering streams and rivers.",
+            "situational": "As the river curves to the left, the water on the inner left bank slows down and drops a large, crescent-shaped pile of sand."
+        },
+        "rawComponents": {
+            "targetAnswer": "Point Bar",
+            "mcqRelatedTerms": [
+                "Cut bank",
+                "Thalweg",
+                "Riffle"
+            ]
+        }
+    },
+    {
+        "factId": "fact_079",
+        "sourceExcerpt": "Oxbow Lake a curved lake that was originally a bend in a river but became separated when the river took a new, straighter course.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "An oxbow lake is a freestanding, curved body of water formed when a meandering river bend is completely cut off from the new, straighter river course.",
+            "situational": "A U-shaped pond sits quietly in a meadow, completely disconnected from the rushing river that originally carved it before breaking a straighter path."
+        },
+        "rawComponents": {
+            "targetAnswer": "Oxbow Lake",
+            "mtfTrueStatement": "An oxbow lake is a curved lake originally part of a river bend that became separated when the river straightened.",
+            "mtfFalseAlternative": "Meander Scar"
+        }
+    },
+    {
+        "factId": "fact_080",
+        "sourceExcerpt": "River Terraces River terraces are step-like landforms found along the sides of a river valley. They represent former floodplains that were left at higher elevations when the river cut downward (incised).",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "River terraces are step-like landforms located along valley sides, representing historical floodplains left isolated at higher elevations after the river incised downward.",
+            "situational": "Giant staircase-like formations flanking a valley, showing exactly how high the river used to be thousands of years ago before it eroded the trench much deeper."
+        },
+        "rawComponents": {
+            "targetAnswer": "River Terraces",
+            "matchPremise": "River Terraces",
+            "matchResponse": "Step-like landforms on valley sides representing former, elevated floodplains."
+        }
+    },
+    {
+        "factId": "fact_081",
+        "sourceExcerpt": "Paired terraces ...form where the vertical downcutting by the river is faster than the lateral migration of the river channel. ...are terraces that occur at the same elevation on both sides of the river valley.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Paired terraces occur at identical elevations on both sides of a river valley and form when vertical downcutting dramatically outpaces lateral channel migration.",
+            "situational": "The flat ledges on the left and right sides of the gorge match up perfectly like opposite stairs, indicating the river plunged straight down rapidly without drifting sideways."
+        },
+        "rawComponents": {
+            "targetAnswer": "Paired terraces",
+            "identAcceptableAnswers": [
+                "Paired terraces",
+                "Paired terrace"
+            ]
+        }
+    },
+    {
+        "factId": "fact_082",
+        "sourceExcerpt": "Unpaired terrace -...form when the channel shifts laterally faster than it cuts down. - ...are terraces that appear on only one side of the river or at different elevations on each side.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Unpaired terraces form when lateral channel shifting outpaces vertical downcutting, resulting in terraces appearing at mismatched elevations or on only one side of the valley.",
+            "situational": "A river slowly slides left as it erodes downward, wiping out the left-side ledge while leaving a single, solitary flat ledge high up on the right side."
+        },
+        "rawComponents": {
+            "targetAnswer": "Unpaired terrace",
+            "mcqRelatedTerms": [
+                "Paired terraces",
+                "Alluvial fans",
+                "Floodplains"
+            ]
+        }
+    },
+    {
+        "factId": "fact_083",
+        "sourceExcerpt": "Fan Apex - The point at which the stream emerges from the mountains. Fan Surface Increasing distance from the apex. Fan Toe -the zone of deposition of the fan runs back from the break of the slope between the fan surface and the flat land.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "An alluvial fan consists of an apex where the stream emerges, a surface spanning outward, and a toe marking the final depositional edge on flat land.",
+            "situational": "The top point of the gravel triangle touches the mountain gap, while the wide, curved bottom edge of the triangle fades into the flat desert floor."
+        },
+        "rawComponents": {
+            "targetAnswer": "Alluvial Fan Zones",
+            "mtfTrueStatement": "The fan apex is where the stream emerges from the mountains, while the fan toe is the final zone of deposition.",
+            "mtfFalseAlternative": "Thalweg"
+        }
+    },
+    {
+        "factId": "fact_084",
+        "sourceExcerpt": "Stream Erosion Streams ability to accumulate and transport soil and weathered rock.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Stream erosion refers to the intrinsic ability of flowing streams to accumulate and transport weathered rock and soil away from its origin.",
+            "situational": "The sheer force of flowing water ripping dirt off the banks and carrying it away to a new location downstream."
+        },
+        "rawComponents": {
+            "targetAnswer": "Stream Erosion",
+            "matchPremise": "Stream Erosion",
+            "matchResponse": "The capability of a stream to accumulate and physically transport soil and weathered rocks."
+        }
+    },
+    {
+        "factId": "fact_085",
+        "sourceExcerpt": "Rills - tiny hillside channels a few centimetres wide and deep that cut by ephemeral rivulets.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Rills are tiny, shallow hillside channels carved by ephemeral rivulets during runoff events.",
+            "situational": "Microscopic valleys carved into the loose soil of a farm field by temporary streams of rainwater running downhill."
+        },
+        "rawComponents": {
+            "targetAnswer": "Rills",
+            "identAcceptableAnswers": [
+                "Rills",
+                "Rill"
+            ]
+        }
+    },
+    {
+        "factId": "fact_086",
+        "sourceExcerpt": "Gullies - are intermediate between rills and arroyos which are larger incised stream beds.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Gullies are deeply incised channels that are larger than rills but smaller than massive arroyos.",
+            "situational": "A trench in the earth that is too wide to jump across, having grown from small rain rivulets but not yet large enough to be considered a major dry wash."
+        },
+        "rawComponents": {
+            "targetAnswer": "Gullies",
+            "mcqRelatedTerms": [
+                "Rills",
+                "Arroyos",
+                "Bedrock Channels"
+            ]
+        }
+    },
+    {
+        "factId": "fact_087",
+        "sourceExcerpt": "Arroyos - also known as wadis, washes, dry washes and coulees are ephemeral streams in arid and semi-arid regions.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Arroyos, also referred to as wadis or dry washes, are large ephemeral stream beds characteristic of arid and semi-arid geographic regions.",
+            "situational": "A large, bone-dry riverbed baking in the Arizona sun, waiting for a rare flash flood to fill its wide sandy floor."
+        },
+        "rawComponents": {
+            "targetAnswer": "Arroyos",
+            "mtfTrueStatement": "Arroyos are ephemeral stream beds found in arid and semi-arid regions, also known as dry washes.",
+            "mtfFalseAlternative": "Perennial Streams"
+        }
+    },
+    {
+        "factId": "fact_088",
+        "sourceExcerpt": "Environmental Controls - this includes fluvio-glacial, peri-glacial, humid, temperate, Mediterranean, arid moonsonal, and equitorial.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Environmental controls on rivers encompass various climatic conditions, including fluvio-glacial, temperate, arid, monsoonal, and equatorial climates.",
+            "situational": "The development of a river is fundamentally dictated by whether it exists in a freezing glacial tundra, a wet rainforest, or a dry desert."
+        },
+        "rawComponents": {
+            "targetAnswer": "Environmental Controls",
+            "matchPremise": "Environmental Controls",
+            "matchResponse": "Climatic influences on river development, such as arid, humid, temperate, or glacial conditions."
+        }
+    },
+    {
+        "factId": "fact_089",
+        "sourceExcerpt": "RELIEF AND SLOPE CONTROL - Slope steepness, irregularity, form and length and relief amplitude runoff and erodability of the land and the character of river and valley development.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Relief and Slope Control dictates river and valley development based on the steepness, length, and irregularity of the land's surface topography.",
+            "situational": "The sheer steepness and bumpy nature of the mountainside controls exactly how fast the water runs off and how violently it erodes the dirt."
+        },
+        "rawComponents": {
+            "targetAnswer": "Relief and Slope Control",
+            "identAcceptableAnswers": [
+                "Relief and Slope Control",
+                "Slope Control",
+                "Relief Control"
+            ]
+        }
+    },
+    {
+        "factId": "fact_090",
+        "sourceExcerpt": "TECTONIC CONTROL - or \"relative stability\", can be considered mainly in terms positive or negative vertical movement and stated in terms of rate (fast or slow) such as millimiters per year, millimeters per millenium or less.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Tectonic control relates to the relative stability of a region, specifically regarding the positive or negative vertical movement of the earth's crust over time.",
+            "situational": "The slow, upward push of the landmass by earthquakes causes the river to cut deeper over millions of years."
+        },
+        "rawComponents": {
+            "targetAnswer": "Tectonic Control",
+            "mcqRelatedTerms": [
+                "Thalassostatic Control",
+                "Environmental Control",
+                "Relief and Slope Control"
+            ]
+        }
+    },
+    {
+        "factId": "fact_091",
+        "sourceExcerpt": "THALASSOSTATIC CONTROL - concern the sector of the stream channel which is affected by the eustatic rise and fall of sealevel.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Thalassostatic control concerns the lower sectors of a stream channel that are directly influenced by the eustatic rising and falling of global sea levels.",
+            "situational": "As the ocean levels drop during an ice age, the river at the coastline is forced to cut a deeper trench to reach the new, lower sea."
+        },
+        "rawComponents": {
+            "targetAnswer": "Thalassostatic Control",
+            "mtfTrueStatement": "Thalassostatic control refers to the influence of eustatic sea-level changes on the sector of a stream channel.",
+            "mtfFalseAlternative": "Tectonic Control"
+        }
+    }
+]

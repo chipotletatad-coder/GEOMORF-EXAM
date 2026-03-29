@@ -1,0 +1,356 @@
+[
+    {
+        "factId": "fact_001",
+        "sourceExcerpt": "JOINTS What are Joints? Landforms related to Jointing.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Joints are structural fractures or cracks in rock formations where no significant displacement or sliding has occurred, heavily influencing subsequent landform development.",
+            "situational": "A solid rock face develops deep stress cracks over time, but neither side of the crack slides past the other, creating a weak point where water can easily enter and erode the rock."
+        },
+        "rawComponents": {
+            "targetAnswer": "Joints",
+            "identAcceptableAnswers": [
+                "Joints",
+                "Jointing",
+                "Rock joints"
+            ]
+        }
+    },
+    {
+        "factId": "fact_002",
+        "sourceExcerpt": "FOLDS What are Folds? Landforms formed by Folding.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Folds occur when originally flat and planar surfaces, such as sedimentary strata, are bent or curved as a result of tectonic compressional forces and plastic deformation.",
+            "situational": "Like pushing on both ends of a thick rug, immense tectonic pressure squeezes horizontal rock layers until they buckle and wave up and down without breaking."
+        },
+        "rawComponents": {
+            "targetAnswer": "Folds",
+            "mcqRelatedTerms": [
+                "Faults",
+                "Joints",
+                "Unconformities"
+            ]
+        }
+    },
+    {
+        "factId": "fact_003",
+        "sourceExcerpt": "FAULTS What are Faults? Landforms associated with Faulting.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Faults are planar fractures or discontinuities in a volume of rock across which there has been significant structural displacement as a result of rock-mass movement.",
+            "situational": "During a massive earthquake, two giant blocks of earth actively crack and slide past each other, permanently offsetting a previously straight road or fence line."
+        },
+        "rawComponents": {
+            "targetAnswer": "Faults",
+            "mtfTrueStatement": "Faults are fractures in a volume of rock across which there has been significant structural displacement.",
+            "mtfFalseAlternative": "Joints"
+        }
+    },
+    {
+        "factId": "fact_004",
+        "sourceExcerpt": "Active Structures- form is directly impressed on modern landscape.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Active structures are geological features whose physical form is directly impressed upon and continuously shapes the modern landscape.",
+            "situational": "An ongoing, moving fault line regularly pushes a mountain ridge higher, directly controlling the shape and elevation of the hills we see today."
+        },
+        "rawComponents": {
+            "targetAnswer": "Active Structures",
+            "matchPremise": "Active Structures",
+            "matchResponse": "Structural features whose form is directly impressed on the modern landscape."
+        }
+    },
+    {
+        "factId": "fact_005",
+        "sourceExcerpt": "Ancient Structural features-influence on a modern landscape is caused by primarily by differential weathering and erosion",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Ancient structural features exert their influence on a modern landscape primarily through the ongoing processes of differential weathering and erosion.",
+            "situational": "A long-dead fault line no longer moves, but the softer rock crushed inside it erodes faster than the surrounding stone, forming a visible valley thousands of years later."
+        },
+        "rawComponents": {
+            "targetAnswer": "Ancient Structural features",
+            "identAcceptableAnswers": [
+                "Ancient Structural features",
+                "Ancient Structures"
+            ]
+        }
+    },
+    {
+        "factId": "fact_006",
+        "sourceExcerpt": "Antecedent stream - stream that continued to down-cut and maintain its original course as an area along its course was uplifted by faulting or folding.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "An antecedent stream is a watercourse that maintains its original path by down-cutting at the same rate that the surrounding area is actively uplifted by faulting or folding.",
+            "situational": "A river acts exactly like a downward-cutting saw, staying perfectly in place while tectonic forces slowly push a mountain range up around it."
+        },
+        "rawComponents": {
+            "targetAnswer": "Antecedent stream",
+            "mcqRelatedTerms": [
+                "Consequent stream",
+                "Subsequent stream",
+                "Insequent stream"
+            ]
+        }
+    },
+    {
+        "factId": "fact_007",
+        "sourceExcerpt": "Anticline- is a fold(in rocks) that is convex upward, at least at some stages of development.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "An anticline is a type of geological fold in rock layers that is convex upward, at least during some stages of its structural development.",
+            "situational": "Horizontal layers of sandstone are squeezed together and buckle upward, forming a structure that looks like the letter 'A' or an arched bridge."
+        },
+        "rawComponents": {
+            "targetAnswer": "Anticline",
+            "mtfTrueStatement": "An anticline is a fold in rocks that is convex upward.",
+            "mtfFalseAlternative": "Syncline"
+        }
+    },
+    {
+        "factId": "fact_008",
+        "sourceExcerpt": "Angle of plunge- is the angle between the axis and a horizontal plane.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "The angle of plunge is geometrically defined in structural geology as the specific angle measured between the fold axis and a horizontal plane.",
+            "situational": "A geologist uses a clinometer to measure exactly how steeply the 'spine' of a folded mountain range dips into the earth compared to a perfectly flat, level horizon."
+        },
+        "rawComponents": {
+            "targetAnswer": "Angle of plunge",
+            "matchPremise": "Angle of plunge",
+            "matchResponse": "The measured angle between the fold axis and a horizontal plane."
+        }
+    },
+    {
+        "factId": "fact_009",
+        "sourceExcerpt": "Arches-natural rock formation where a rock arch forms, with an opening underneath. Most natural arches form as a narrow bridge, walled by cliffs, become narrower from erosion",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Arches are natural rock formations featuring an opening underneath, typically starting as a narrow bridge walled by cliffs that progressively becomes narrower from erosion.",
+            "situational": "Wind and water slowly carve away the softer bottom center of a freestanding sandstone wall until a distinct window or bridge shape is left standing."
+        },
+        "rawComponents": {
+            "targetAnswer": "Arches",
+            "identAcceptableAnswers": [
+                "Arches",
+                "Natural arches",
+                "Arch"
+            ]
+        }
+    },
+    {
+        "factId": "fact_010",
+        "sourceExcerpt": "Axial plane- the plane that bisects the angle between the two limbs.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "In structural geology, the axial plane is defined as the imaginary geometric plane that bisects the angle formed between the two limbs of a fold.",
+            "situational": "If you were to drop a giant, perfectly flat sheet of glass straight down the exact middle of a folded rock wave, dividing it into two equal, symmetrical halves, that is the axial plane."
+        },
+        "rawComponents": {
+            "targetAnswer": "Axial plane",
+            "mcqRelatedTerms": [
+                "Angle of plunge",
+                "Fold axis",
+                "Hinge line"
+            ]
+        }
+    },
+    {
+        "factId": "fact_011",
+        "sourceExcerpt": "Buttes- is an isolated hill with steep, often vertical sides and a small, relatively flat top; buttes are smaller than mesas, plateaus, and table landforms.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "A butte is an isolated hill characterized by steep, vertical sides and a small, flat top, distinguishing it geomorphologically as smaller than mesas or plateaus.",
+            "situational": "A lone, tall rock tower with a flat roof stands prominently in the middle of a desert plain, looking like a natural skyscraper compared to the wider, larger flat mountains nearby."
+        },
+        "rawComponents": {
+            "targetAnswer": "Buttes",
+            "mtfTrueStatement": "Buttes are isolated hills with steep vertical sides and a small flat top, smaller than mesas and plateaus.",
+            "mtfFalseAlternative": "Cuestas"
+        }
+    },
+    {
+        "factId": "fact_012",
+        "sourceExcerpt": "Cirque-amphitheater-like valley formed by glacial erosion.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "A cirque is an amphitheater-like, bowl-shaped valley formed high on a mountainside strictly by the processes of glacial erosion.",
+            "situational": "A massive glacier grinds out a huge, semi-circular hollow near the peak of a mountain, leaving a rock shape that perfectly resembles a giant Roman sporting arena."
+        },
+        "rawComponents": {
+            "targetAnswer": "Cirque",
+            "matchPremise": "Cirque",
+            "matchResponse": "An amphitheater-like valley formed primarily by glacial erosion."
+        }
+    },
+    {
+        "factId": "fact_013",
+        "sourceExcerpt": "Cuestas- are asymmetric ridges with one long gentle slope generally coinciding with the dip of the resistant bed or beds.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Cuestas are asymmetric geological ridges featuring one long, gentle slope that generally coincides with the dip of underlying resistant rock beds.",
+            "situational": "A hiker approaches a hill where the front side is a long, slow, easy walk up a gently tilted rock layer, and the back side is a sudden, sharp, steep cliff drop-off."
+        },
+        "rawComponents": {
+            "targetAnswer": "Cuestas",
+            "identAcceptableAnswers": [
+                "Cuestas",
+                "Cuesta"
+            ]
+        }
+    },
+    {
+        "factId": "fact_014",
+        "sourceExcerpt": "HORST ...is a fault block that has been uplifted relative to the blocks on either side.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "A horst is a specific type of fault block that has been vertically uplifted relative to the adjacent crustal blocks located on either side of it.",
+            "situational": "Between two parallel earthquake fault lines, the center chunk of land is squeezed and pushed significantly higher than the surrounding valleys."
+        },
+        "rawComponents": {
+            "targetAnswer": "Horst",
+            "mcqRelatedTerms": [
+                "Graben",
+                "Syncline",
+                "Cuesta"
+            ]
+        }
+    },
+    {
+        "factId": "fact_015",
+        "sourceExcerpt": "GRABEN ...is a piece of Earth's crust that is shifted downward in comparison to adjacent crust known as \"horsts,\" which are shifted upward.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "A graben is a block of the Earth's crust that has shifted downward relative to the adjacent, upward-shifted crustal blocks known as horsts.",
+            "situational": "The earth's crust pulls apart under tension, allowing a massive central block of land to drop down into a steep-sided trench, looking much like a sunken living room."
+        },
+        "rawComponents": {
+            "targetAnswer": "Graben",
+            "mtfTrueStatement": "A graben is a piece of the Earth's crust that has shifted downward in comparison to adjacent horsts.",
+            "mtfFalseAlternative": "Anticline"
+        }
+    },
+    {
+        "factId": "fact_016",
+        "sourceExcerpt": "FAULT BLOCK MOUNTAINS",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Fault block mountains are massive landforms created by the widespread extensional or compressional movement of large crustal blocks along faults, typically featuring horsts and grabens.",
+            "situational": "Entire mountain ranges, like the Sierra Nevada, are created not by the crumpling and folding of rock, but by massive rigid blocks of rock tilting and lifting along deep subterranean cracks."
+        },
+        "rawComponents": {
+            "targetAnswer": "Fault Block Mountains",
+            "matchPremise": "Fault Block Mountains",
+            "matchResponse": "Mountains formed by the widespread movement and uplifting of large crustal blocks along faults."
+        }
+    },
+    {
+        "factId": "fact_017",
+        "sourceExcerpt": "1. Common drainage patterns: 1) Dendritic Pattern, 2) Trellis Pattern, 3) Radial Pattern, 4) Centripetal Pattern, 5) Rectangular Pattern, and 6) Deranged Pattern. (modified from Gabler et al., 2007)",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "According to Gabler et al. (2007), common structural drainage patterns include the Dendritic, Trellis, Radial, Centripetal, Rectangular, and Deranged patterns.",
+            "situational": "A hydrologist flying over a structural basin notes that the rivers form a specific geometric layout—like a tree, a grid, or a wheel—depending precisely on the underlying faults and folds."
+        },
+        "rawComponents": {
+            "targetAnswer": "Common drainage patterns",
+            "identAcceptableAnswers": [
+                "Common drainage patterns",
+                "Drainage patterns"
+            ]
+        }
+    },
+    {
+        "factId": "fact_018",
+        "sourceExcerpt": "-DOME",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "A dome is a structural geomorphic feature consisting of symmetrical anticlines that intersect at their respective apices, dipping outward in all directions away from a central high point.",
+            "situational": "The subterranean rock layers warp upward into a perfect circular blister; if you were to pour water exactly on the top, it would run downhill equally in 360 degrees."
+        },
+        "rawComponents": {
+            "targetAnswer": "Dome",
+            "mcqRelatedTerms": [
+                "Basin",
+                "Graben",
+                "Doubly Plunging Syncline"
+            ]
+        }
+    },
+    {
+        "factId": "fact_019",
+        "sourceExcerpt": "-BASIN",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "A structural basin is a large-scale depression of rock layers characterized by strata that all dip inward toward a central, lowest topographic point.",
+            "situational": "Tectonic plates warp the earth downward into a massive geological bowl shape, causing all the surrounding rock layers to naturally slope toward the middle."
+        },
+        "rawComponents": {
+            "targetAnswer": "Basin",
+            "mtfTrueStatement": "A structural basin is a depression where rock strata dip inward toward a central low point.",
+            "mtfFalseAlternative": "Dome"
+        }
+    },
+    {
+        "factId": "fact_020",
+        "sourceExcerpt": "-DOUBLY PLUNGING ANTICLINE",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "A doubly plunging anticline is a fold that dips downward at both ends of its primary axis, forming an elongated, oval-like shape in map view.",
+            "situational": "Imagine an overturned canoe sitting on the ground; the structural spine is highest in the middle but curves downward into the earth at both the front and back."
+        },
+        "rawComponents": {
+            "targetAnswer": "Doubly Plunging Anticline",
+            "matchPremise": "Doubly Plunging Anticline",
+            "matchResponse": "A fold that dips downward at both ends of its axis, forming an elongated oval shape."
+        }
+    },
+    {
+        "factId": "fact_021",
+        "sourceExcerpt": "-DOUBLY PLUNGING SYNCLINE",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "A doubly plunging syncline is a trough-shaped geological fold where the axis curves upward at both ends, forming an elongated, boat-like depression.",
+            "situational": "An elongated, U-shaped valley where not only do the side walls slope down toward the middle, but the front and back ends of the valley also curve up to enclose it."
+        },
+        "rawComponents": {
+            "targetAnswer": "Doubly Plunging Syncline",
+            "identAcceptableAnswers": [
+                "Doubly Plunging Syncline",
+                "Plunging Syncline"
+            ]
+        }
+    },
+    {
+        "factId": "fact_022",
+        "sourceExcerpt": "-CONJUGATED FAULT SET",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "A conjugated fault set consists of two distinct sets of faults that form simultaneously under the same regional stress, typically intersecting each other at an acute angle.",
+            "situational": "A massive block of rock is squeezed under pressure, causing it to crack in a cross-hatch or 'X' pattern because the force acts uniformly to break it in two predictable, intersecting directions."
+        },
+        "rawComponents": {
+            "targetAnswer": "Conjugated Fault Set",
+            "mcqRelatedTerms": [
+                "Parasol Ribbing",
+                "Axial Plane",
+                "Dendritic Pattern"
+            ]
+        }
+    },
+    {
+        "factId": "fact_023",
+        "sourceExcerpt": "-TOPOGRAPHIC EXPRESSION",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Topographic expression refers to the physical, surface-level manifestation or visible landform produced by an underlying geological structure.",
+            "situational": "You cannot see the buried, inactive fault line itself under the soil, but you can see the long, straight cliff (escarpment) it created on the surface—that cliff is its structural expression."
+        },
+        "rawComponents": {
+            "targetAnswer": "Topographic Expression",
+            "mtfTrueStatement": "Topographic expression refers to the physical surface landform produced by an underlying geological structure.",
+            "mtfFalseAlternative": "Angle of plunge"
+        }
+    }
+]

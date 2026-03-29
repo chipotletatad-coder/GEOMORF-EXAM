@@ -1,0 +1,248 @@
+[
+    {
+        "factId": "fact_001",
+        "sourceExcerpt": "The geologic time scale is a timeline that shows Earth's history divided into units of time called geochronologic units. It's based on the fossil record, rock layers, and other geological events.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "The geologic time scale is a comprehensive timeline illustrating Earth's history, divided into specific units of time known as geochronologic units, based on fossil records and rock layers.",
+            "situational": "A geologist looks at a massive chart on the wall that maps out the entire 4.5 billion-year lifespan of the planet, sectioned off by major evolutionary and geological milestones."
+        },
+        "rawComponents": {
+            "targetAnswer": "Geologic time scale",
+            "identAcceptableAnswers": [
+                "Geologic time scale",
+                "Geological time scale",
+                "Time scale"
+            ]
+        }
+    },
+    {
+        "factId": "fact_002",
+        "sourceExcerpt": "These divisions are called geochronologic units (geo: rock, chronology: time).",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Geochronologic units are the specific divisions of the geologic time scale, combining the roots 'geo' for rock and 'chronology' for time.",
+            "situational": "When scientists slice Earth's history into specific eras and periods based on rock layers, they use these specific time-rock measurement categories."
+        },
+        "rawComponents": {
+            "targetAnswer": "Geochronologic units",
+            "matchPremise": "Geochronologic units",
+            "matchResponse": "Divisions of Earth's history based on life-forms and rocks, combining terms for 'rock' and 'time'."
+        }
+    },
+    {
+        "factId": "fact_003",
+        "sourceExcerpt": "Most of these life-forms are found as fossils, which are the remains or traces of an organism from the geologic past.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Fossils are defined as the preserved remains or traces of an organism from the geologic past.",
+            "situational": "A paleontologist carefully brushes dirt away from a footprint perfectly preserved in stone, revealing evidence of a creature that walked there millions of years ago."
+        },
+        "rawComponents": {
+            "targetAnswer": "Fossils",
+            "mcqRelatedTerms": [
+                "Geochronologic units",
+                "Zircon crystals",
+                "Sedimentary rocks"
+            ]
+        }
+    },
+    {
+        "factId": "fact_004",
+        "sourceExcerpt": "Formation of Earth 4.56 Billion Years Ago",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "According to the geologic time scale timeline, the formation of the Earth occurred approximately 4.56 billion years ago.",
+            "situational": "When setting the absolute starting clock for our planet's existence, scientists point to a date over four and a half billion years in the past."
+        },
+        "rawComponents": {
+            "targetAnswer": "4.56 Billion Years Ago",
+            "identAcceptableAnswers": [
+                "4.56 Billion Years Ago",
+                "4.56 Billion",
+                "4.56 Ga"
+            ]
+        }
+    },
+    {
+        "factId": "fact_005",
+        "sourceExcerpt": "Oldest Zircon Crystal 4.4 billion years old",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "The oldest known Zircon crystal on the geologic time scale is dated to be 4.4 billion years old.",
+            "situational": "A researcher analyzing the absolute oldest surviving mineral fragment from the early Earth determines it formed 4.4 billion years ago."
+        },
+        "rawComponents": {
+            "targetAnswer": "4.4 billion years old",
+            "mtfTrueStatement": "The oldest known Zircon crystal is approximately 4.4 billion years old.",
+            "mtfFalseAlternative": "3.5 billion years old"
+        }
+    },
+    {
+        "factId": "fact_006",
+        "sourceExcerpt": "Isua - First Sedimentary Evidence for Oceans and Earliest Isotopic Evidence for Life",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "The Isua geological formation provides the first sedimentary evidence for oceans and the earliest isotopic evidence for life on Earth.",
+            "situational": "Geologists studying an ancient rock sequence in Greenland find chemical signatures proving that liquid water oceans and basic biological life existed incredibly early in Earth's history."
+        },
+        "rawComponents": {
+            "targetAnswer": "Isua",
+            "matchPremise": "Isua",
+            "matchResponse": "The geological site providing the first sedimentary evidence for oceans and earliest isotopic evidence for life."
+        }
+    },
+    {
+        "factId": "fact_007",
+        "sourceExcerpt": "Apex Chert - Earliest Fossils",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "The Apex Chert formation is recognized on the geologic timeline as containing the earliest known fossils.",
+            "situational": "When searching for the absolute oldest physical remains of microscopic organisms preserved in rock, scientists look to this specific Australian rock formation."
+        },
+        "rawComponents": {
+            "targetAnswer": "Apex Chert",
+            "identAcceptableAnswers": [
+                "Apex Chert"
+            ]
+        }
+    },
+    {
+        "factId": "fact_008",
+        "sourceExcerpt": "GEOMORPHIC PROCESSES: Terrestrial Processes, Extra-terrestrial Processes",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Geomorphic processes are broadly divided into two main categories: Terrestrial Processes and Extra-terrestrial Processes.",
+            "situational": "A geomorphologist classifies landform-altering events based on whether they originate from forces on our planet, like a river, or forces from space, like a meteorite impact."
+        },
+        "rawComponents": {
+            "targetAnswer": "Terrestrial and Extra-terrestrial",
+            "mcqRelatedTerms": [
+                "Biological and Chemical",
+                "Aggradational and Denudational",
+                "Static and Dynamic"
+            ]
+        }
+    },
+    {
+        "factId": "fact_009",
+        "sourceExcerpt": "Exogenetic Processes: Weathering, Erosion/Degradation, Transportation, Deposition/Aggradation, Mass movement, Denudation",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Exogenetic geomorphic processes include weathering, erosion, transportation, deposition, mass movement, and denudation.",
+            "situational": "All the external, surface-level forces driven by weather, gravity, and water that scrape, move, and build up the landscape from the outside."
+        },
+        "rawComponents": {
+            "targetAnswer": "Exogenetic Processes",
+            "mtfTrueStatement": "Weathering, erosion, transportation, and mass movement are classified as exogenetic geomorphic processes.",
+            "mtfFalseAlternative": "Endogenetic Processes"
+        }
+    },
+    {
+        "factId": "fact_010",
+        "sourceExcerpt": "Weathering: Physical Weathering, Chemical Weathering, Biological Weathering",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "The exogenetic process of weathering is sub-categorized into Physical, Chemical, and Biological weathering.",
+            "situational": "A rock breaking down can happen because it is smashed by ice (physical), dissolved by acid rain (chemical), or split by tree roots (biological)."
+        },
+        "rawComponents": {
+            "targetAnswer": "Types of Weathering",
+            "matchPremise": "Weathering sub-categories",
+            "matchResponse": "Divided into Physical, Chemical, and Biological types."
+        }
+    },
+    {
+        "factId": "fact_011",
+        "sourceExcerpt": "Endogenetic Processes: Faulting and Folding, Volcanism, Earthquake, Landslide, Diastrophism, Metamorphism",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Endogenetic geomorphic processes originate from within the Earth and include faulting, folding, volcanism, earthquakes, landslides, diastrophism, and metamorphism.",
+            "situational": "Internal tectonic and geothermal forces push mountains up, crack the crust, and melt rock, altering the landscape from the inside out."
+        },
+        "rawComponents": {
+            "targetAnswer": "Endogenetic Processes",
+            "mcqRelatedTerms": [
+                "Exogenetic Processes",
+                "Extra-terrestrial Processes",
+                "Atmospheric Processes"
+            ]
+        }
+    },
+    {
+        "factId": "fact_012",
+        "sourceExcerpt": "GUIDING PRINCIPLES: CONSERVATION, TRANSPORT RULES, EVENT SIZE AND FREQUENCY",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "The three guiding principles in geomorphology discussed are Conservation, Transport Rules, and Event Size and Frequency.",
+            "situational": "When studying how a landscape changes over time, a geomorphologist strictly applies these three core theoretical frameworks to understand the movement of earth materials."
+        },
+        "rawComponents": {
+            "targetAnswer": "Conservation, Transport Rules, Event Size and Frequency",
+            "identAcceptableAnswers": [
+                "Conservation, Transport Rules, Event Size and Frequency",
+                "Conservation, Transport Rules, and Event Size and Frequency"
+            ]
+        }
+    },
+    {
+        "factId": "fact_013",
+        "sourceExcerpt": "CONSERVATION: \"the rate of the change of... within a definable volume equals the rate at which it is produced within that space, plus the rate at which it is transported into the volume across the boundaries, minus the rate at which it is lost across the boundaries.\"",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "The principle of Conservation dictates that the rate of change within a volume equals its production rate plus the rate it is transported in, minus the rate it is lost.",
+            "situational": "Just like a bank account, the amount of sand on a beach depends exactly on how much sand is created there, plus how much washes in, minus how much washes away."
+        },
+        "rawComponents": {
+            "targetAnswer": "Conservation",
+            "mtfTrueStatement": "The principle of Conservation states that change in a volume equals production plus transport in, minus transport out.",
+            "mtfFalseAlternative": "Transport Rules"
+        }
+    },
+    {
+        "factId": "fact_014",
+        "sourceExcerpt": "TRANSPORT RULES: The transport of a substance is often proportional to the gradients of some quantity. Ex.: Water and soil move down topographic gradients. Chemical moves down chemical concentration gradients. Heat moves down thermal gradients.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Transport Rules state that the movement of a substance is proportional to gradients, such as water moving down topographic gradients or heat moving down thermal gradients.",
+            "situational": "Things naturally flow from high to low; rivers run down steep hills, heat moves from hot areas to cold areas, and concentrated chemicals spread to less concentrated areas."
+        },
+        "rawComponents": {
+            "targetAnswer": "Transport Rules",
+            "matchPremise": "Transport Rules",
+            "matchResponse": "The principle stating that the transport of a substance is proportional to the gradients of a quantity."
+        }
+    },
+    {
+        "factId": "fact_015",
+        "sourceExcerpt": "EVENT SIZE AND FREQUENCY: ...geomorphic systems are forced by highly variable environmental conditions.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "The principle of Event Size and Frequency addresses the fact that geomorphic systems are forced by highly variable environmental conditions.",
+            "situational": "A river valley's shape is determined not just by everyday steady water flow, but by the rare, massive 100-year floods that drastically carve out the landscape."
+        },
+        "rawComponents": {
+            "targetAnswer": "Event Size and Frequency",
+            "identAcceptableAnswers": [
+                "Event Size and Frequency"
+            ]
+        }
+    },
+    {
+        "factId": "fact_016",
+        "sourceExcerpt": "READ & RESEARCH ON THE FOLLOWING FIGURES/PERSON OF GEMORPHOLOGY: WILLIAM DAVIS MORRIS, WALTER PENCK, GROVE KARL GILBERT, CHARLES LYELL, GEORGE CUVIER, JAMES HUTTON, JOHN PLAYFAIR",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Key historical figures in geomorphology assigned for research include William Davis Morris, Walter Penck, Grove Karl Gilbert, Charles Lyell, George Cuvier, James Hutton, and John Playfair.",
+            "situational": "A student preparing for a geomorphology history exam must study the foundational theories proposed by this specific list of pioneering earth scientists."
+        },
+        "rawComponents": {
+            "targetAnswer": "Figures of Geomorphology",
+            "mcqRelatedTerms": [
+                "Geochronologic units",
+                "Endogenetic Processes",
+                "Transport Rules"
+            ]
+        }
+    }
+]

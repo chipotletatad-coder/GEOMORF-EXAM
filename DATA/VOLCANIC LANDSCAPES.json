@@ -1,0 +1,757 @@
+[
+    {
+        "factId": "fact_001",
+        "sourceExcerpt": "A volcano is an opening in a planet or moon's crust through which molten rock and gases trapped under the surface erupt, often forming a hill or mountain.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "A volcano is an opening in a planet or moon's crust through which trapped molten rock and gases erupt, typically forming a hill or mountain.",
+            "situational": "A planetary geologist observes a vent on the lunar surface where subterranean pressure has pushed out gas and liquid rock, building up a large surface mound."
+        },
+        "rawComponents": {
+            "targetAnswer": "Volcano",
+            "identAcceptableAnswers": [
+                "Volcano",
+                "Volcanoes"
+            ]
+        }
+    },
+    {
+        "factId": "fact_002",
+        "sourceExcerpt": "Volcanoes can form in three (3) ways: Divergent Plate Boundaries, Convergent Plate Boundaries, Hot Spots",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Volcanoes can form in three primary ways: at divergent plate boundaries, convergent plate boundaries, and over hot spots.",
+            "situational": "A newly discovered volcanic chain must have originated from either tectonic plates pulling apart, tectonic plates crashing together, or a stationary plume of magma deep in the mantle."
+        },
+        "rawComponents": {
+            "targetAnswer": "Formation of Volcanoes",
+            "mcqRelatedTerms": [
+                "Eruption Categories",
+                "Polygenetic Events",
+                "Parasol Ribbing"
+            ]
+        }
+    },
+    {
+        "factId": "fact_003",
+        "sourceExcerpt": "When enough magma builds up in the magma chamber, it forces its way up to the surface and erupts. Increase pressure from the exsolved gases in the magma.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Volcanic eruptions are triggered when sufficient magma builds up in a chamber and increased pressure from exsolved gases forces it to the surface.",
+            "situational": "Like shaking a carbonated soda bottle, the expanding trapped gases within the liquid rock create so much internal force that the liquid is violently expelled upward."
+        },
+        "rawComponents": {
+            "targetAnswer": "Exsolved gases",
+            "mtfTrueStatement": "Increased pressure from exsolved gases in the magma forces it to the surface, causing an eruption.",
+            "mtfFalseAlternative": "Tectonic suction"
+        }
+    },
+    {
+        "factId": "fact_004",
+        "sourceExcerpt": "EFFUSIVE Is a type of volcanic eruption in which lava steadily flows out of a volcano onto the ground.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "An effusive eruption is characterized by lava steadily flowing out of a volcano onto the surrounding ground.",
+            "situational": "Instead of exploding into the sky, the liquid rock quietly and continuously oozes out of the vent, running down the mountainside like a thick river."
+        },
+        "rawComponents": {
+            "targetAnswer": "Effusive Eruption",
+            "matchPremise": "Effusive Eruption",
+            "matchResponse": "A type of eruption in which lava steadily flows out of the volcano onto the ground."
+        }
+    },
+    {
+        "factId": "fact_005",
+        "sourceExcerpt": "EXPLOSIVE Is a type of volcanic eruption that is violent. It gives off a blast of ash, lava and other volcanic fragments in the air.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "An explosive eruption is a violent volcanic event that blasts ash, lava, and other volcanic fragments high into the air.",
+            "situational": "A highly pressurized volcano suddenly detonates, shooting a catastrophic column of pulverized rock, debris, and ash miles into the atmosphere."
+        },
+        "rawComponents": {
+            "targetAnswer": "Explosive",
+            "identAcceptableAnswers": [
+                "Explosive",
+                "Explosive Eruption"
+            ]
+        }
+    },
+    {
+        "factId": "fact_006",
+        "sourceExcerpt": "THE ICELANDIC TYPE is characterized by effusions of molten basaltic lava that flow from long, parallel fissures. Such outpourings often build lava plateaus.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "The Icelandic eruption type is characterized by effusions of molten basaltic lava flowing from long, parallel fissures, often building large lava plateaus.",
+            "situational": "Liquid rock spills out continuously from massive, parallel cracks in the earth rather than a central cone, eventually creating a vast, flat highland."
+        },
+        "rawComponents": {
+            "targetAnswer": "Icelandic Type",
+            "mcqRelatedTerms": [
+                "Hawaiian Type",
+                "Strombolian Type",
+                "Vulcanian Type"
+            ]
+        }
+    },
+    {
+        "factId": "fact_007",
+        "sourceExcerpt": "THE HAWAIIAN TYPE is similar to the Icelandic variety, however, fluid lava flows from a volcano's summit and radial fissures to form shield volcanoes, which are quite large and have gentle slopes.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "The Hawaiian eruption type involves fluid lava flowing from a summit and radial fissures to form large, gently sloping shield volcanoes.",
+            "situational": "Highly fluid lava oozes out from a central peak and surrounding cracks, slowly building up a massive, broad mountain with very low inclines."
+        },
+        "rawComponents": {
+            "targetAnswer": "Hawaiian Type",
+            "mtfTrueStatement": "The Hawaiian eruption type forms large shield volcanoes with gentle slopes as fluid lava flows from the summit and radial fissures.",
+            "mtfFalseAlternative": "Pelean Type"
+        }
+    },
+    {
+        "factId": "fact_008",
+        "sourceExcerpt": "STROMBOLIAN ERUPTIONS involve moderate bursts of expanding gases that eject clots of incandescent lava in cyclical or nearly continuous small eruptions. ...called the \"lighthouse of the Mediterranean.\"",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Strombolian eruptions feature nearly continuous, moderate cyclical bursts of expanding gases ejecting incandescent lava clots, famously known as the 'lighthouse of the Mediterranean.'",
+            "situational": "A volcano regularly pulses every few minutes, tossing glowing, molten blobs of rock into the air like a natural beacon visible to passing ships at night."
+        },
+        "rawComponents": {
+            "targetAnswer": "Strombolian Eruptions",
+            "matchPremise": "Strombolian Eruption",
+            "matchResponse": "Cyclical, moderate bursts of gas ejecting incandescent lava, nicknamed the 'lighthouse of the Mediterranean.'"
+        }
+    },
+    {
+        "factId": "fact_009",
+        "sourceExcerpt": "THE VULCANIAN TYPE named for Vulcano Island near Stromboli, generally involves moderate explosions of gas laden with volcanic ash. This mixture forms dark, turbulent eruption clouds that rapidly ascend and expand in convoluted shapes.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "The Vulcanian eruption type generates moderate explosions of ash-laden gas, creating dark, turbulent eruption clouds that ascend rapidly in convoluted shapes.",
+            "situational": "A sudden, moderate blast clears a hardened magma plug, sending a dark, highly turbulent and expanding cloud of ash rapidly into the sky above the crater."
+        },
+        "rawComponents": {
+            "targetAnswer": "Vulcanian Type",
+            "identAcceptableAnswers": [
+                "Vulcanian",
+                "Vulcanian Type",
+                "Vulcanian Eruption"
+            ]
+        }
+    },
+    {
+        "factId": "fact_010",
+        "sourceExcerpt": "A PELEAN ERUPTION is associated with explosive outbursts that generate pyroclastic flows, dense mixtures of hot volcanic fragments and gas. ...The fluidized slurries produced by these eruptions are heavier than air but are of low viscosity and pour down valleys and slopes at great velocities.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "A Pelean eruption is characterized by explosive outbursts that generate fast-moving, dense pyroclastic flows of hot volcanic fragments and gas down slopes.",
+            "situational": "A violent collapse of a lava dome sends a heavier-than-air, superheated avalanche of gas and pulverized rock rushing down the mountain valley at hurricane speeds."
+        },
+        "rawComponents": {
+            "targetAnswer": "Pelean Eruption",
+            "mcqRelatedTerms": [
+                "Hawaiian Eruption",
+                "Plinian Eruption",
+                "Icelandic Eruption"
+            ]
+        }
+    },
+    {
+        "factId": "fact_011",
+        "sourceExcerpt": "THE PLINIAN TYPE is an intensely violent kind of volcanic eruption. In this type of eruption, gases boiling out of gas-rich magma generate enormous and nearly continuous jetting blasts that core out the magma conduit and rip it apart. ...Lightning strikes caused by a buildup of static electricity are common close to Plinian ash clouds",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "The Plinian eruption type features intensely violent, continuous jetting blasts of gas-rich magma, often generating static lightning strikes within their enormous ash clouds.",
+            "situational": "An incredibly powerful, sustained blast shoots a towering column of ash into the stratosphere like a rocket exhaust, with frequent lightning arcing through the dark plume."
+        },
+        "rawComponents": {
+            "targetAnswer": "Plinian Type",
+            "mtfTrueStatement": "The Plinian eruption type generates continuous, highly violent jetting blasts that can cause lightning strikes in the resulting ash cloud.",
+            "mtfFalseAlternative": "Effusive Type"
+        }
+    },
+    {
+        "factId": "fact_012",
+        "sourceExcerpt": "MONOGENETIC EVENTS – single small eruption",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Monogenetic volcanic events are defined strictly as single, small eruptions.",
+            "situational": "A volcano erupts exactly once in its geological lifespan, leaving behind a small cone, and then goes completely extinct."
+        },
+        "rawComponents": {
+            "targetAnswer": "Monogenetic Events",
+            "matchPremise": "Monogenetic Events",
+            "matchResponse": "A classification referring to a single, small volcanic eruption."
+        }
+    },
+    {
+        "factId": "fact_013",
+        "sourceExcerpt": "POLYGENETIC EVENTS – sequence of eruptive events",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Polygenetic volcanic events are characterized by a sequence or series of eruptive events over time.",
+            "situational": "A large mountain has a documented history of erupting repeatedly over hundreds of thousands of years, building upon itself layer by layer."
+        },
+        "rawComponents": {
+            "targetAnswer": "Polygenetic Events",
+            "identAcceptableAnswers": [
+                "Polygenetic",
+                "Polygenetic Events"
+            ]
+        }
+    },
+    {
+        "factId": "fact_014",
+        "sourceExcerpt": "Three (3) Main Types of Volcanoes: Composite, Shield, Cinder Cone",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "The three main types of volcanoes are categorized as Composite, Shield, and Cinder Cone.",
+            "situational": "When classifying the core morphology of volcanic structures, a geomorphologist will typically place them into one of these three primary categories based on size and shape."
+        },
+        "rawComponents": {
+            "targetAnswer": "Composite, Shield, Cinder Cone",
+            "mcqRelatedTerms": [
+                "Maar, Caldera, Hornito",
+                "Icelandic, Hawaiian, Plinian",
+                "Lava Dome, Tumuli, Spatter Cone"
+            ]
+        }
+    },
+    {
+        "factId": "fact_015",
+        "sourceExcerpt": "Composite Tall with steep slopes, Nearly Symmetrical, Violent loud eruptions",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Composite volcanoes are characterized by being tall with steep slopes, nearly symmetrical, and known for violent, loud eruptions.",
+            "situational": "A massive, perfectly cone-shaped mountain towers over the landscape, historically infamous for highly destructive and noisy explosive blasts."
+        },
+        "rawComponents": {
+            "targetAnswer": "Composite Volcano",
+            "mtfTrueStatement": "Composite volcanoes are tall, nearly symmetrical, and known for producing violent and loud eruptions.",
+            "mtfFalseAlternative": "Shield Volcanoes"
+        }
+    },
+    {
+        "factId": "fact_016",
+        "sourceExcerpt": "Shield Broad base, Gently sloping slopes, Quiet eruptions",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Shield volcanoes are distinguished by their broad base, gently sloping sides, and relatively quiet eruptions.",
+            "situational": "A massive, flattened dome stretches across the horizon, releasing slow, unexplosive rivers of lava without major concussive force."
+        },
+        "rawComponents": {
+            "targetAnswer": "Shield Volcano",
+            "matchPremise": "Shield Volcano features",
+            "matchResponse": "A broad base, gently sloping sides, and characteristically quiet eruptions."
+        }
+    },
+    {
+        "factId": "fact_017",
+        "sourceExcerpt": "Cinder Cone Small, Steep slopes, Explosive eruptions",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Cinder cone volcanoes are structurally small, possess steep slopes, and generally feature explosive eruptions.",
+            "situational": "A modest but sharply angled hill rapidly builds itself up by explosively spitting out small fragments of volcanic rock around its immediate vent."
+        },
+        "rawComponents": {
+            "targetAnswer": "Cinder Cone",
+            "identAcceptableAnswers": [
+                "Cinder Cone",
+                "Cinder Cones"
+            ]
+        }
+    },
+    {
+        "factId": "fact_018",
+        "sourceExcerpt": "SHIELD When a centralized vent produces low-viscosity flows over a long period of time... Basaltic lava. Less violent eruptions. No layers, as the volcano just consists of lava.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Shield volcanoes lack alternating layers because they consist almost entirely of low-viscosity basaltic lava flows produced from a central vent over a long time.",
+            "situational": "Because the liquid rock is so thin and runny, it doesn't pile up ash or debris, leaving the resulting mountain composed strictly of solid, stacked lava rock."
+        },
+        "rawComponents": {
+            "targetAnswer": "Shield Volcano composition",
+            "mcqRelatedTerms": [
+                "Alternating layers of tephra",
+                "Pyroclastic blocks and bombs",
+                "Viscous andesitic magma"
+            ]
+        }
+    },
+    {
+        "factId": "fact_019",
+        "sourceExcerpt": "CINDER Built from (cinders) particles and blobs of congealed lava ejected from a single vent. Rarely rise more than a thousand feet or so above their surroundings. Known to be the simplest form of a volcano.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Cinder volcanoes are considered the simplest form of a volcano, rarely rising more than a thousand feet and built from congealed lava particles ejected from a single vent.",
+            "situational": "A highly straightforward volcanic hill, built simply by an accumulation of loose, hardened lava pebbles falling back around a single eruptive hole."
+        },
+        "rawComponents": {
+            "targetAnswer": "Simplest form",
+            "mtfTrueStatement": "Cinder volcanoes are known to be the simplest form of a volcano, built from particles ejected from a single vent.",
+            "mtfFalseAlternative": "Most complex form"
+        }
+    },
+    {
+        "factId": "fact_020",
+        "sourceExcerpt": "COMPOSITE Composite volcanoes are also called stratovolcanoes. They form from alternating layers of lava and tephra. Forms tall peaks due to viscous lava.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Composite volcanoes, also known as stratovolcanoes, achieve their tall peaks due to viscous lava and form from alternating layers of lava and tephra.",
+            "situational": "A cross-section of this towering mountain would look like a cake, showing distinct bands of hardened lava interspersed with layers of compacted ash and rubble."
+        },
+        "rawComponents": {
+            "targetAnswer": "Stratovolcanoes",
+            "matchPremise": "Composite Volcanoes",
+            "matchResponse": "Also called stratovolcanoes, formed from alternating layers of viscous lava and tephra."
+        }
+    },
+    {
+        "factId": "fact_021",
+        "sourceExcerpt": "Shield Volcano Gentle slopes-between 2 and 10 degrees. The Hawaiian example rises 10 km from the sea floor.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "A shield volcano typically exhibits very gentle slopes, measuring between 2 and 10 degrees.",
+            "situational": "A hiker walking up the side of this massive Hawaiian structure barely notices the incline, as the angle is roughly only 5 degrees all the way to the top."
+        },
+        "rawComponents": {
+            "targetAnswer": "2 and 10 degrees",
+            "identAcceptableAnswers": [
+                "2 and 10 degrees",
+                "2-10 degrees",
+                "between 2 and 10 degrees"
+            ]
+        }
+    },
+    {
+        "factId": "fact_022",
+        "sourceExcerpt": "Cinder Cone Steep slopes-33 degrees. Smallest of the 3 types.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "A cinder cone is the smallest of the three main types and features steep slopes averaging roughly 33 degrees.",
+            "situational": "The loose fragments of rock naturally stack at their maximum angle of repose, creating a small but sharply angled 33-degree hill."
+        },
+        "rawComponents": {
+            "targetAnswer": "33 degrees",
+            "mcqRelatedTerms": [
+                "2 to 10 degrees",
+                "Less than 33 degrees",
+                "90 degrees"
+            ]
+        }
+    },
+    {
+        "factId": "fact_023",
+        "sourceExcerpt": "Composite Volcano Slopes less than 33 degrees. Considerably larger than cinder cones",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Composite volcanoes are considerably larger than cinder cones and generally possess slopes that are less than 33 degrees.",
+            "situational": "Though it appears highly imposing and steep, the actual measured angle of this massive stratovolcano's sides is slightly gentler than the small, loose rubble piles of a cinder cone."
+        },
+        "rawComponents": {
+            "targetAnswer": "Less than 33 degrees",
+            "mtfTrueStatement": "Composite volcanoes are considerably larger than cinder cones and typically have slopes less than 33 degrees.",
+            "mtfFalseAlternative": "Greater than 45 degrees"
+        }
+    },
+    {
+        "factId": "fact_024",
+        "sourceExcerpt": "Shield Volcano [Composition] Basalt. Layers of solidified lava flows.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "The primary composition of a shield volcano is basalt, forming layers of purely solidified lava flows.",
+            "situational": "Geologists sampling the rock of this broad mountain find only thin, running sequences of mafic rock that cooled directly from liquid, with no ash."
+        },
+        "rawComponents": {
+            "targetAnswer": "Shield Volcano Composition",
+            "matchPremise": "Shield Volcano Composition",
+            "matchResponse": "Composed of basalt in layers of purely solidified lava flows."
+        }
+    },
+    {
+        "factId": "fact_025",
+        "sourceExcerpt": "Cinder Cone [Composition] Pyroclastic fragments of any composition. Basalt is most common.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Cinder cones are composed of pyroclastic fragments of any composition, though basalt is the most commonly found material.",
+            "situational": "While you might occasionally find different types of explosive debris making up this small, steep hill, the vast majority of the loose rubble is mafic."
+        },
+        "rawComponents": {
+            "targetAnswer": "Basalt",
+            "identAcceptableAnswers": [
+                "Basalt",
+                "Basaltic"
+            ]
+        }
+    },
+    {
+        "factId": "fact_026",
+        "sourceExcerpt": "Composite Volcano [Composition] Layers of pyroclastic fragments and lava flows. Mostly andesite.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Composite volcanoes consist of alternating layers of pyroclastic fragments and lava flows, with the primary rock composition being mostly andesite.",
+            "situational": "The viscous material building up this stratovolcano's layers is primarily an intermediate volcanic rock, rather than highly fluid mafic rock."
+        },
+        "rawComponents": {
+            "targetAnswer": "Andesite",
+            "mcqRelatedTerms": [
+                "Basalt",
+                "Granite",
+                "Obsidian"
+            ]
+        }
+    },
+    {
+        "factId": "fact_027",
+        "sourceExcerpt": "Various volcano types are associated with the viscosity of the magma.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "The structural form and type of a various volcano are directly associated with the viscosity of its underlying magma.",
+            "situational": "Whether a mountain becomes a flat, broad dome or a steep, explosive peak is determined primarily by how thick and sticky the liquid rock is."
+        },
+        "rawComponents": {
+            "targetAnswer": "Viscosity",
+            "mtfTrueStatement": "The structural types of volcanoes are highly associated with the viscosity of the magma they produce.",
+            "mtfFalseAlternative": "Temperature of the air"
+        }
+    },
+    {
+        "factId": "fact_028",
+        "sourceExcerpt": "BASIC LAVA VOLCANOES Basaltic volcano types Characteristically very fluid. <7° Lava Shields, Lava dome ~70, Built most entirely of magma flows, Low viscous mafic magma, Lava cone, Lava mound, Lava disc",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Basic lava volcanoes, such as lava shields, mounds, and discs, are basaltic types built almost entirely of highly fluid, low-viscosity mafic magma.",
+            "situational": "These structures are very flat and broad because the dark, mafic liquid they erupt is extremely thin and runny, spreading easily over great distances."
+        },
+        "rawComponents": {
+            "targetAnswer": "Basic Lava Volcanoes",
+            "matchPremise": "Basic Lava Volcanoes",
+            "matchResponse": "Basaltic, highly fluid, low-viscosity mafic magma structures like lava shields and mounds."
+        }
+    },
+    {
+        "factId": "fact_029",
+        "sourceExcerpt": "ACIDIC LAVA VOLCANOES Very viscous Steep-sided volcano Violent eruption a. Cumulo-dome or mameton b. Tholoid c. Plug dome (spine if small)",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Acidic lava volcanoes produce highly viscous magma, resulting in steep-sided structures and violent eruptions, with examples including Cumulo-domes, Tholoids, and Plug domes.",
+            "situational": "Because the felsic liquid rock is incredibly thick and refuses to flow easily, it clogs the vent, creating steep, bulging domes that eventually explode violently."
+        },
+        "rawComponents": {
+            "targetAnswer": "Acidic Lava Volcanoes",
+            "identAcceptableAnswers": [
+                "Acidic Lava Volcanoes",
+                "Acidic Volcanoes",
+                "Acidic Lava"
+            ]
+        }
+    },
+    {
+        "factId": "fact_030",
+        "sourceExcerpt": "PYROCLASTIC VOLCANOES Composed of lava fragments Build-up heaps of debris Slope depends on the angle of rest of the fragments. Scoria cone, Scoria mound, Maar, Nested scoria cone, Strato-volcano",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Pyroclastic volcanoes are heaps of debris composed of lava fragments whose slope is strictly determined by the angle of rest of the accumulated fragments.",
+            "situational": "Like pouring a bucket of gravel on the ground, the steepness of this volcano type is limited exactly by how steep a pile the loose, fiery rocks can hold before sliding down."
+        },
+        "rawComponents": {
+            "targetAnswer": "Angle of rest",
+            "mcqRelatedTerms": [
+                "Viscosity of the magma",
+                "Volume of lava flow",
+                "Atmospheric temperature"
+            ]
+        }
+    },
+    {
+        "factId": "fact_031",
+        "sourceExcerpt": "MAGMA Magma is extremely hot liquid and semi-liquid rock located under the Earth's surface.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Magma is defined as extremely hot liquid and semi-liquid rock that is located exclusively underneath the Earth's surface.",
+            "situational": "While the material is still trapped deep in a subterranean chamber and has not yet breached the crust, geologists use this specific term for it."
+        },
+        "rawComponents": {
+            "targetAnswer": "Magma",
+            "mtfTrueStatement": "Magma refers to extremely hot liquid and semi-liquid rock located beneath the Earth's surface.",
+            "mtfFalseAlternative": "Lava"
+        }
+    },
+    {
+        "factId": "fact_032",
+        "sourceExcerpt": "LAVA Magma that flows on the earth's surface.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Lava is the distinct term used for magma once it successfully breaches and flows onto the Earth's surface.",
+            "situational": "The moment the molten rock exits the volcanic vent and meets the open air, its scientific classification changes to this term."
+        },
+        "rawComponents": {
+            "targetAnswer": "Lava",
+            "matchPremise": "Lava",
+            "matchResponse": "Magma that has breached and flows upon the Earth's surface."
+        }
+    },
+    {
+        "factId": "fact_033",
+        "sourceExcerpt": "PYROCLASTICS Pyroclastic means 'fire broken' and is the term for rocks formed from fragments produced by volcanic explosions.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Pyroclastic translates literally to 'fire broken' and describes rocks formed from fragments produced by explosive volcanic activity.",
+            "situational": "A geologist analyzes a rock that is clearly a welded mixture of shattered, heat-fractured shards created during a violent explosive blast."
+        },
+        "rawComponents": {
+            "targetAnswer": "Pyroclastic",
+            "identAcceptableAnswers": [
+                "Pyroclastic",
+                "Pyroclastics",
+                "Tephra"
+            ]
+        }
+    },
+    {
+        "factId": "fact_034",
+        "sourceExcerpt": "Volcanic Bombs (Large magma blobs) > 64 mm (2.5 inch)",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Volcanic bombs are classified as large, ejected magma blobs that measure greater than 64 mm in diameter.",
+            "situational": "A massive, aerodynamic chunk of still-molten rock larger than a baseball is hurled through the air during an eruption."
+        },
+        "rawComponents": {
+            "targetAnswer": "Volcanic Bombs",
+            "mcqRelatedTerms": [
+                "Lapilli",
+                "Volcanic Ash",
+                "Volcanic Dust"
+            ]
+        }
+    },
+    {
+        "factId": "fact_035",
+        "sourceExcerpt": "Volcanic Blocks (Large pieces of solid rock) > 64 mm (2.5 inch)",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Volcanic blocks are large fragments of pre-existing, solid rock exceeding 64 mm in size ejected during an eruption.",
+            "situational": "Instead of molten blobs, the explosion rips huge, jagged, already-hardened boulders from the side of the crater, hurling them outwards."
+        },
+        "rawComponents": {
+            "targetAnswer": "Volcanic Blocks",
+            "mtfTrueStatement": "Volcanic blocks are ejected pieces of solid rock that are larger than 64 mm.",
+            "mtfFalseAlternative": "Volcanic Bombs"
+        }
+    },
+    {
+        "factId": "fact_036",
+        "sourceExcerpt": "Lapilli (\"Little rocks\") < 64 mm (2.5 inch)",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Lapilli, translating to 'little rocks', are volcanic fragments measuring less than 64 mm but larger than ash.",
+            "situational": "Pebble-sized volcanic debris raining down from the eruption cloud, often nicknamed 'cinders', that bounce harmlessly off hard hats."
+        },
+        "rawComponents": {
+            "targetAnswer": "Lapilli",
+            "matchPremise": "Lapilli",
+            "matchResponse": "Volcanic fragments meaning 'little rocks', measuring less than 64 mm."
+        }
+    },
+    {
+        "factId": "fact_037",
+        "sourceExcerpt": "Volcanic ash (Majority of material caused by rapid expansion of gas) < 2 mm",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Volcanic ash makes up the majority of material caused by rapid gas expansion and consists of particles smaller than 2 mm.",
+            "situational": "A gritty, sand-like precipitation falls from the sky after a blast, composed of pulverized rock shards smaller than a grain of rice."
+        },
+        "rawComponents": {
+            "targetAnswer": "Volcanic Ash",
+            "identAcceptableAnswers": [
+                "Volcanic Ash",
+                "Ash"
+            ]
+        }
+    },
+    {
+        "factId": "fact_038",
+        "sourceExcerpt": "Volcanic Dust (Fine Volcanic Ash) < 0.063 mm (0.0025 inch)",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Volcanic dust, also known as fine volcanic ash, is the smallest pyroclastic classification, measuring less than 0.063 mm.",
+            "situational": "An incredibly fine, flour-like powder that can travel thousands of miles on upper atmospheric winds, easily clogging airplane engines."
+        },
+        "rawComponents": {
+            "targetAnswer": "Volcanic Dust",
+            "mcqRelatedTerms": [
+                "Lapilli",
+                "Volcanic Blocks",
+                "Volcanic Bombs"
+            ]
+        }
+    },
+    {
+        "factId": "fact_039",
+        "sourceExcerpt": "VOLCANIC GASES Magma contains dissolved gas that is released as it moves towards the surface and as it erupts, providing the driving force for most eruptions. H2O, SO2, CO2",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Dissolved volcanic gases, primarily composed of H2O, SO2, and CO2, provide the main driving force for most eruptions as they are released.",
+            "situational": "The incredible explosive power of a volcano is largely fueled by the rapid expansion of water vapor, sulfur dioxide, and carbon dioxide escaping the liquid rock."
+        },
+        "rawComponents": {
+            "targetAnswer": "H2O, SO2, CO2",
+            "mtfTrueStatement": "The dissolved gases providing the driving force for eruptions are primarily H2O, SO2, and CO2.",
+            "mtfFalseAlternative": "Oxygen and Nitrogen"
+        }
+    },
+    {
+        "factId": "fact_040",
+        "sourceExcerpt": "CALDERA A caldera is a large depression formed when a volcano erupts and collapses.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "A caldera is defined as a large, wide depression formed by the collapse of a volcano following a massive eruption.",
+            "situational": "Instead of a cone pointing upwards, the entire top of the mountain has caved into its own empty magma chamber, leaving a giant bowl-shaped crater."
+        },
+        "rawComponents": {
+            "targetAnswer": "Caldera",
+            "matchPremise": "Caldera",
+            "matchResponse": "A large depression created when a volcano violently erupts and then collapses inward."
+        }
+    },
+    {
+        "factId": "fact_041",
+        "sourceExcerpt": "Crater-Lake Calderas :result from the collapse of a stratovolcano after a Plinian eruption",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Crater-Lake Calderas are specifically formed from the collapse of a stratovolcano following a massive Plinian eruption.",
+            "situational": "A highly violent jetting blast empties the chamber beneath a tall composite volcano, causing the peak to fall in and eventually fill with water."
+        },
+        "rawComponents": {
+            "targetAnswer": "Crater-Lake Calderas",
+            "identAcceptableAnswers": [
+                "Crater-Lake Calderas",
+                "Crater Lake Calderas",
+                "Crater-Lake"
+            ]
+        }
+    },
+    {
+        "factId": "fact_042",
+        "sourceExcerpt": "Resurgent Calderas :result from the widespread collapse of vast magma chambers.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Resurgent Calderas are the result of the widespread geological collapse of incredibly vast underlying magma chambers.",
+            "situational": "An area the size of a national park sinks into the earth after a super-eruption drains a colossal underground sea of magma."
+        },
+        "rawComponents": {
+            "targetAnswer": "Resurgent Calderas",
+            "mcqRelatedTerms": [
+                "Shield Volcano Calderas",
+                "Crater-Lake Calderas",
+                "Maar Craters"
+            ]
+        }
+    },
+    {
+        "factId": "fact_043",
+        "sourceExcerpt": "Shield Volcano Calderas :not a result from singular explosive eruptions. They instead subside in gradual stages, due to the episodic release of lava.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Shield Volcano Calderas do not form from singular explosive events, but instead subside in gradual stages due to the episodic release of lava.",
+            "situational": "The ground at the summit slowly and incrementally sinks downward over decades as the thin basaltic lava is repeatedly drained out from underneath."
+        },
+        "rawComponents": {
+            "targetAnswer": "Shield Volcano Calderas",
+            "mtfTrueStatement": "Shield Volcano Calderas subside gradually due to episodic lava release, rather than forming from singular explosive eruptions.",
+            "mtfFalseAlternative": "Resurgent Calderas"
+        }
+    },
+    {
+        "factId": "fact_044",
+        "sourceExcerpt": "MAAR A maar is a low-relief, broad volcanic crater formed by shallow explosive eruptions.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "A maar is a broad, low-relief volcanic crater specifically generated by shallow explosive eruptions.",
+            "situational": "A wide, shallow hole in an otherwise flat landscape, often filled with a small lake, created by a sudden, shallow subterranean blast."
+        },
+        "rawComponents": {
+            "targetAnswer": "Maar",
+            "matchPremise": "Maar",
+            "matchResponse": "A broad, low-relief crater formed by shallow volcanic explosions."
+        }
+    },
+    {
+        "factId": "fact_045",
+        "sourceExcerpt": "[Maar] :small crater blasted by a low-temperature volcanic explosion and not associated with a volcanic cone. WATER TABLE / GROUND WATER / LAKE.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "A Maar is a small crater blasted by a low-temperature volcanic explosion, often involving groundwater, and is fundamentally not associated with a volcanic cone.",
+            "situational": "Magma hits an underground aquifer, causing a massive steam explosion that blows a hole in the flat earth, leaving no mountain or cone behind."
+        },
+        "rawComponents": {
+            "targetAnswer": "Maar",
+            "identAcceptableAnswers": [
+                "Maar",
+                "Maars"
+            ]
+        }
+    },
+    {
+        "factId": "fact_046",
+        "sourceExcerpt": "PARASOL RIBBING The radial pattern of uniform sized valleys with regularly spaced ribs between them is what has been called \"PARASOL RIBBING\".",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Parasol Ribbing describes the radial pattern of uniform-sized valleys featuring regularly spaced ribs extending down a volcano's slopes.",
+            "situational": "Erosion creates perfectly spaced, symmetrical grooves radiating outward down the sides of the cone, making the mountain look like the top of a giant umbrella."
+        },
+        "rawComponents": {
+            "targetAnswer": "Parasol Ribbing",
+            "mcqRelatedTerms": [
+                "Columnar Jointing",
+                "Radial Fissures",
+                "Dendritic Drainage"
+            ]
+        }
+    },
+    {
+        "factId": "fact_047",
+        "sourceExcerpt": "VOLCANIC NECK Volcanic neck is the solidified magma trapped inside a volcano.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "A volcanic neck is the physical formation of solidified magma that was trapped inside the central conduit of a volcano.",
+            "situational": "Long after the loose ash cone of the mountain has eroded away, the ultra-hard central pillar of frozen magma remains standing tall."
+        },
+        "rawComponents": {
+            "targetAnswer": "Volcanic neck",
+            "mtfTrueStatement": "A volcanic neck consists of the solidified magma that became trapped inside a volcano's conduit.",
+            "mtfFalseAlternative": "Lava Tube"
+        }
+    },
+    {
+        "factId": "fact_048",
+        "sourceExcerpt": "HORNITO (\"Little oven\") ...are small (usually a few meters high) rootless spatter cones that form on the surface of a (usually basaltic pahoehoe) lava flow. Typically, hornitos are steep sided.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Hornitos, meaning 'little ovens', are small, steep-sided, rootless spatter cones forming directly on the surface of an active lava flow.",
+            "situational": "A tiny, isolated chimney made of hardened lava spatter forms on top of a crusting lava river, venting gas and bits of magma independent of the main crater."
+        },
+        "rawComponents": {
+            "targetAnswer": "Hornito",
+            "matchPremise": "Hornito",
+            "matchResponse": "A small, steep-sided rootless spatter cone forming on the surface of a lava flow."
+        }
+    },
+    {
+        "factId": "fact_049",
+        "sourceExcerpt": "LAVA BLISTERS (Lava Tumuli) formed when lava welled up beneath the surface, eventually causing the crust of the lava tubes above to buckle and bulge. Globs of molten lava oozed out of the newly made cracks, giving the formations their unique structures.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Lava Blisters, or Lava Tumuli, form when subterranean lava swells, causing the overhead crust to buckle, bulge, and ooze molten lava through cracks.",
+            "situational": "Pressure inside a flowing lava tube causes the hardened rock ceiling to push upward into a mound, cracking the surface and letting small amounts of liquid rock leak out."
+        },
+        "rawComponents": {
+            "targetAnswer": "Lava Tumuli",
+            "identAcceptableAnswers": [
+                "Lava Tumuli",
+                "Lava Blisters",
+                "Tumuli",
+                "Blisters"
+            ]
+        }
+    }
+]

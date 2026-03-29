@@ -1,0 +1,404 @@
+[
+    {
+        "factId": "fact_001",
+        "sourceExcerpt": "Aggradation is the term used in geology for the increase in land elevation, typically in a river system, due to the deposition of sediment.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Aggradation is defined in geology as the increase in land elevation, typically within a river system, resulting from the deposition of sediment.",
+            "situational": "A river continuously dumps thick layers of mud and gravel onto its bed over several decades, causing the physical floor of the valley to rise higher and higher."
+        },
+        "rawComponents": {
+            "targetAnswer": "Aggradation",
+            "identAcceptableAnswers": [
+                "Aggradation"
+            ]
+        }
+    },
+    {
+        "factId": "fact_002",
+        "sourceExcerpt": "Creep is a slow downslope movement of particles that occurs on every slope covered with loose, weathered material.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Creep is the exceedingly slow downslope movement of particles occurring on any slope that is covered with loose, weathered material.",
+            "situational": "Over the course of twenty years, a fence built on a grassy hill slowly tilts forward as the top layer of soil imperceptibly slides downward."
+        },
+        "rawComponents": {
+            "targetAnswer": "Creep",
+            "mcqRelatedTerms": [
+                "Earthflow",
+                "Debris Slide",
+                "Rockfall"
+            ]
+        }
+    },
+    {
+        "factId": "fact_003",
+        "sourceExcerpt": "Debris Avalanche is formed when an unstable slope collapses and debris is transported away from the slope.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "A debris avalanche forms when an unstable slope suddenly collapses, resulting in debris being rapidly transported away from the slope.",
+            "situational": "A massive section of a mountainside gives way all at once, sending a chaotic, high-speed wave of shattered trees, boulders, and dirt roaring down into the valley."
+        },
+        "rawComponents": {
+            "targetAnswer": "Debris Avalanche",
+            "mtfTrueStatement": "A debris avalanche occurs when an unstable slope collapses, causing debris to be transported away from the slope.",
+            "mtfFalseAlternative": "Gelifluction"
+        }
+    },
+    {
+        "factId": "fact_004",
+        "sourceExcerpt": "Debris Slide is a mass of predominantly unconsolidated and incoherent soil and rock fragments that has slid or rolled rapidly down a steep slope.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "A debris slide consists of predominantly unconsolidated, incoherent soil and rock fragments that slide or roll rapidly down a steep slope.",
+            "situational": "A loose pile of dry dirt and fragmented rocks loses its grip on a steep incline and tumbles down the hill as a disjointed mass."
+        },
+        "rawComponents": {
+            "targetAnswer": "Debris Slide",
+            "matchPremise": "Debris Slide",
+            "matchResponse": "A rapid downward sliding or rolling of predominantly unconsolidated and incoherent soil and rock fragments."
+        }
+    },
+    {
+        "factId": "fact_005",
+        "sourceExcerpt": "Debris Fall a relatively free downward or forward falling of unconsolidated or poorly consolidated earth or rocky debris from a cliff, cave, or an arch.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "A debris fall is the relatively free downward or forward falling of unconsolidated or poorly consolidated earth or rocky debris from a steep feature like a cliff or cave.",
+            "situational": "Chunks of loose dirt and small rocks suddenly drop straight through the air off the overhanging lip of a sea cliff, crashing onto the beach below."
+        },
+        "rawComponents": {
+            "targetAnswer": "Debris Fall",
+            "identAcceptableAnswers": [
+                "Debris Fall",
+                "Debris falls"
+            ]
+        }
+    },
+    {
+        "factId": "fact_006",
+        "sourceExcerpt": "Earthflow is a downslope viscous flow of fine-grained materials that have been saturated with water, and moves under the pull of gravity.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "An earthflow is a downslope, viscous flow of water-saturated, fine-grained materials driven entirely by the pull of gravity.",
+            "situational": "Following a week of heavy rain, a hillside of fine clay turns into a thick, sludgy liquid that slowly oozes downward like wet cement."
+        },
+        "rawComponents": {
+            "targetAnswer": "Earthflow",
+            "mcqRelatedTerms": [
+                "Creep",
+                "Frost Heaving",
+                "Debris Avalanche"
+            ]
+        }
+    },
+    {
+        "factId": "fact_007",
+        "sourceExcerpt": "Erosion is the action of surface processes (such as water or wind) that removes soil, rock, or dissolved material from one location to another.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Erosion is the physical action of surface processes, such as wind or flowing water, removing and transporting soil, rock, or dissolved material to a new location.",
+            "situational": "A strong river current rips sand and pebbles from the riverbank and carries them several miles downstream."
+        },
+        "rawComponents": {
+            "targetAnswer": "Erosion",
+            "mtfTrueStatement": "Erosion involves surface processes like water or wind removing and transporting rock or soil from one location to another.",
+            "mtfFalseAlternative": "Aggradation"
+        }
+    },
+    {
+        "factId": "fact_008",
+        "sourceExcerpt": "Frost Heaving (or a frost heave) is an upward swelling of soil during freezing conditions caused by an increased presence of ice as it grows towards the surface.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Frost heaving is the upward swelling of soil during freezing conditions, driven by the increased presence and growth of ice lenses towards the surface.",
+            "situational": "During a harsh winter, the moisture trapped under a paved road freezes and expands upward, creating a large, cracked bump in the asphalt."
+        },
+        "rawComponents": {
+            "targetAnswer": "Frost Heaving",
+            "matchPremise": "Frost Heaving",
+            "matchResponse": "The upward swelling of soil during freezing conditions due to ice growing towards the surface."
+        }
+    },
+    {
+        "factId": "fact_009",
+        "sourceExcerpt": "Gelifluction, is the seasonal freeze-thaw action upon water-logged top soils which induces downslope movement.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Gelifluction is the specific downslope movement induced by the seasonal freeze-thaw action acting upon water-logged top soils, often in periglacial environments.",
+            "situational": "In the tundra, the summer sun melts the top layer of ice, turning the soil into a wet sludge that slowly slides over the permanently frozen permafrost beneath it."
+        },
+        "rawComponents": {
+            "targetAnswer": "Gelifluction",
+            "identAcceptableAnswers": [
+                "Gelifluction",
+                "Solifluction"
+            ]
+        }
+    },
+    {
+        "factId": "fact_010",
+        "sourceExcerpt": "Gully is a landform created by running water, eroding sharply into soil, typically on a hillside.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "A gully is a landform created by the sharp, localized erosion of running water into soil, most typically found on hillsides.",
+            "situational": "Heavy runoff from a storm carves a deep, impassable trench into a farmer's sloped field, far too wide to be stepped across."
+        },
+        "rawComponents": {
+            "targetAnswer": "Gully",
+            "mcqRelatedTerms": [
+                "Rill",
+                "River Terrace",
+                "Alluvial Fan"
+            ]
+        }
+    },
+    {
+        "factId": "fact_011",
+        "sourceExcerpt": "DENUDATIONAL PROCESSES - The long-term sum of processes that cause the wearing away of the Earth's surface leading to a reduction in elevation and relief of landforms.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "Denudational processes represent the long-term sum of all processes that wear away the Earth's surface, leading to a reduction in overall elevation and relief.",
+            "situational": "Over millions of years, a towering, jagged mountain range is slowly worn down into flat, rolling hills by the combined forces of wind, rain, and gravity."
+        },
+        "rawComponents": {
+            "targetAnswer": "Denudational Processes",
+            "mtfTrueStatement": "Denudational processes represent the long-term wearing away of the Earth's surface, reducing elevation and relief.",
+            "mtfFalseAlternative": "Aggradational Processes"
+        }
+    },
+    {
+        "factId": "fact_012",
+        "sourceExcerpt": "WEATHERING - The breaking down of rocks, soil, and minerals as well as wood and artificial materials through contact with the Earth's atmosphere, water, and biological organisms.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "Weathering is the in-situ breaking down of rocks, minerals, and soils through direct contact with the Earth's atmosphere, water, and biological organisms.",
+            "situational": "A solid granite boulder slowly cracks and turns into crumbling gravel over decades because of constant exposure to acidic rain and expanding tree roots."
+        },
+        "rawComponents": {
+            "targetAnswer": "Weathering",
+            "matchPremise": "Weathering",
+            "matchResponse": "The breakdown of rocks and minerals through contact with the atmosphere, water, and biological organisms."
+        }
+    },
+    {
+        "factId": "fact_013",
+        "sourceExcerpt": "MASS WASTING - The geomorphic process by which soil, sand, regolith, and rock move downslope typically as a solid, continuous or discontinuous mass, largely under the force of gravity.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Mass wasting is the geomorphic process where soil, regolith, and rock move downslope under the direct influence of gravity.",
+            "situational": "Without the need for a flowing river or blowing wind, an entire cliff face suddenly detaches and plummets to the ground simply because it became too heavy to hold itself up."
+        },
+        "rawComponents": {
+            "targetAnswer": "Mass Wasting",
+            "identAcceptableAnswers": [
+                "Mass Wasting",
+                "Mass movement",
+                "Slope failure"
+            ]
+        }
+    },
+    {
+        "factId": "fact_014",
+        "sourceExcerpt": "Peneplain ... to reduce the land almost to baselevel (sea level), leaving so little gradient that essentially no more erosion could occur.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "A peneplain is a landscape reduced almost to baselevel (sea level), leaving such a minimal gradient that essentially no further erosion can occur.",
+            "situational": "A once-mountainous continent has been worn completely flat over eons, turning into a vast, featureless plain barely above the ocean surface where rivers barely have the slope to flow."
+        },
+        "rawComponents": {
+            "targetAnswer": "Peneplain",
+            "mcqRelatedTerms": [
+                "River Terrace",
+                "Alluvial Fan",
+                "Hornito"
+            ]
+        }
+    },
+    {
+        "factId": "fact_015",
+        "sourceExcerpt": "The peneplain concept was named in 1889 by William M. Davis, who believed it to be the final stage of his geomorphic cycle of landform evolution.",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "The peneplain concept was formally named in 1889 by William M. Davis, representing the final stage in his proposed geomorphic cycle of landform evolution.",
+            "situational": "A historical geology student learns that a 19th-century scientist named William M. Davis theorized that all rough terrain eventually flattens out in a final 'old age' stage of the earth."
+        },
+        "rawComponents": {
+            "targetAnswer": "William M. Davis",
+            "mtfTrueStatement": "The peneplain concept was named in 1889 by William M. Davis as the final stage of landform evolution.",
+            "mtfFalseAlternative": "James Hutton"
+        }
+    },
+    {
+        "factId": "fact_016",
+        "sourceExcerpt": "Geomorphic cycle of landform evolution: (a) Youth, (b) Maturity, (c) Old age.",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "William M. Davis's geomorphic cycle of landform evolution is divided into three sequential stages: Youth, Maturity, and Old age.",
+            "situational": "A landscape starts with steep, jagged v-shaped valleys (youth), smooths out into rolling hills (maturity), and eventually becomes a flat peneplain (old age)."
+        },
+        "rawComponents": {
+            "targetAnswer": "Geomorphic Cycle Stages",
+            "matchPremise": "Geomorphic Cycle of Landform Evolution",
+            "matchResponse": "Categorized into stages of Youth, Maturity, and Old age."
+        }
+    },
+    {
+        "factId": "fact_017",
+        "sourceExcerpt": "RIVER TERRACE A river terrace is a step-like landform that extends along the side of a river valley.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "A river terrace is defined as a step-like landform extending longitudinally along the side of a river valley.",
+            "situational": "Looking across a gorge, a geologist sees massive, flat staircases carved into the valley walls, showing exactly how high the river used to be before it cut deeper."
+        },
+        "rawComponents": {
+            "targetAnswer": "River Terrace",
+            "identAcceptableAnswers": [
+                "River Terrace",
+                "Terrace",
+                "Fluvial Terrace"
+            ]
+        }
+    },
+    {
+        "factId": "fact_018",
+        "sourceExcerpt": "Terraces form when a river abandons a floodplain and cuts into bedrock.",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "River terraces are formed when a river formally abandons its established floodplain and actively cuts downward into the underlying bedrock.",
+            "situational": "Due to a sudden drop in sea level, a river begins aggressively slicing downward like a knife, leaving its old, flat sandy banks stranded high above the new water line."
+        },
+        "rawComponents": {
+            "targetAnswer": "Abandons a floodplain and cuts into bedrock",
+            "mcqRelatedTerms": [
+                "Deposits excess sediment over a wide area",
+                "Experiences a sudden increase in volcanic ash",
+                "Spreads out to form an anastomosing channel"
+            ]
+        }
+    },
+    {
+        "factId": "fact_019",
+        "sourceExcerpt": "T0 = modern floodplain",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "In terrace chronology, T0 designates the active, modern floodplain of the river system.",
+            "situational": "The flat land immediately adjacent to the current river that still gets covered in water during heavy spring storms."
+        },
+        "rawComponents": {
+            "targetAnswer": "Modern floodplain",
+            "mtfTrueStatement": "In river terrace labeling, T0 represents the modern floodplain.",
+            "mtfFalseAlternative": "Oldest terrace surface"
+        }
+    },
+    {
+        "factId": "fact_020",
+        "sourceExcerpt": "T1 = oldest terrace surface",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "In terrace chronology, T1 designates the highest and therefore oldest terrace surface in the sequence.",
+            "situational": "The highest flat ledge located at the very top of the valley wall, representing the river's original position millions of years ago."
+        },
+        "rawComponents": {
+            "targetAnswer": "T1",
+            "matchPremise": "T1",
+            "matchResponse": "The designation for the oldest terrace surface."
+        }
+    },
+    {
+        "factId": "fact_021",
+        "sourceExcerpt": "T4 = future/youngest terrace",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "In a hypothetical sequence extending downward, T4 represents the future or youngest terrace surface that will form.",
+            "situational": "A predicted flat ledge that will eventually be left behind as the river continues to carve deeper into the earth in the distant future."
+        },
+        "rawComponents": {
+            "targetAnswer": "T4",
+            "identAcceptableAnswers": [
+                "T4",
+                "Future terrace",
+                "Youngest terrace"
+            ]
+        }
+    },
+    {
+        "factId": "fact_022",
+        "sourceExcerpt": "t1 = age of T1 terrace surface",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "The variable t1 is mathematically used to represent the chronological age of the T1 terrace surface.",
+            "situational": "A scientist uses carbon dating to determine that the highest ledge (T1) was formed exactly 2.5 million years ago, assigning this value to t1."
+        },
+        "rawComponents": {
+            "targetAnswer": "Age of T1 terrace surface",
+            "mcqRelatedTerms": [
+                "Height of T1 terrace",
+                "Average rate of incision",
+                "Modern floodplain depth"
+            ]
+        }
+    },
+    {
+        "factId": "fact_023",
+        "sourceExcerpt": "h1 = height of T1 terrace",
+        "recommendedExamType": "MTF",
+        "dualModeData": {
+            "normal": "The variable h1 represents the physical height of the T1 terrace above the modern river level.",
+            "situational": "A surveyor measures that the oldest flat ledge on the valley wall sits exactly 150 meters above the current flowing water, recording this as h1."
+        },
+        "rawComponents": {
+            "targetAnswer": "Height of T1 terrace",
+            "mtfTrueStatement": "The variable h1 represents the height of the T1 terrace.",
+            "mtfFalseAlternative": "Age of the T1 terrace"
+        }
+    },
+    {
+        "factId": "fact_024",
+        "sourceExcerpt": "r1 = average rate of incision. r1 = h1 / t1",
+        "recommendedExamType": "MATCH",
+        "dualModeData": {
+            "normal": "The average rate of river incision (r1) is calculated by dividing the height of the terrace (h1) by the age of the terrace (t1).",
+            "situational": "To figure out how fast the river has been cutting into the ground over time, a geologist divides the 150-meter drop by the 2.5 million years it took to fall that far."
+        },
+        "rawComponents": {
+            "targetAnswer": "Average rate of incision",
+            "matchPremise": "r1 = h1 / t1",
+            "matchResponse": "The mathematical formula to determine the average rate of river incision."
+        }
+    },
+    {
+        "factId": "fact_025",
+        "sourceExcerpt": "AGGRADATIONAL LANDFORMS. FANS is a triangle-shaped deposit of gravel, sand, and even smaller pieces of sediment, such as silt.",
+        "recommendedExamType": "IDENT",
+        "dualModeData": {
+            "normal": "Fans are aggradational landforms consisting of a triangle-shaped deposit of gravel, sand, and smaller sediments like silt.",
+            "situational": "At the base of a steep mountain gorge, a massive pile of loose rock and sand spreads out onto the flat valley floor in the shape of a slice of pie."
+        },
+        "rawComponents": {
+            "targetAnswer": "Fans",
+            "identAcceptableAnswers": [
+                "Fans",
+                "Fan",
+                "Alluvial Fan"
+            ]
+        }
+    },
+    {
+        "factId": "fact_026",
+        "sourceExcerpt": "Example: Scree fan and Alluvial fan",
+        "recommendedExamType": "MCQ",
+        "dualModeData": {
+            "normal": "Specific examples of fan-shaped aggradational landforms include scree fans and alluvial fans.",
+            "situational": "Depending on whether the triangular pile of debris was formed by gravity pulling down dry rocks or a river dumping wet sediment, it falls into one of these two classifications."
+        },
+        "rawComponents": {
+            "targetAnswer": "Scree fan and Alluvial fan",
+            "mcqRelatedTerms": [
+                "River terrace and Peneplain",
+                "Gully and Rill",
+                "Debris fall and Earthflow"
+            ]
+        }
+    }
+]
